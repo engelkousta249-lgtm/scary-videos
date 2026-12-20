@@ -1,0 +1,151 @@
+{
+ "slug": "dont-count-the-stairs",
+ "title": "If you count 14 stairs, don't step on the last one. #shorts",
+ "scenes": [
+  {
+   "lines": [
+    "There are thirteen stairs down to my basement.",
+    "I count them every night."
+   ],
+   "prompt": "looking down a steep old wooden basement staircase, pitch black darkness at the bottom, nobody, hanging bulb",
+   "seed": 21,
+   "motion": "zoom_out",
+   "sfx": [
+    "boom",
+    [
+     "creak",
+     1.8
+    ]
+   ]
+  },
+  {
+   "lines": [
+    "My grandmother made me promise.",
+    "If you ever count fourteen,",
+    "do not step on the last one."
+   ],
+   "prompt": "creepy old grandmother with grey hair bun, hollow staring eyes, raising one finger in warning, close-up portrait, candlelight",
+   "seed": 33,
+   "motion": "zoom_in"
+  },
+  {
+   "lines": [
+    "Tonight, the power went out."
+   ],
+   "prompt": "scared man with messy black hair and huge wide staring eyes, plain mustard yellow t-shirt, holding a flashlight under his face, pitch black room",
+   "seed": 451,
+   "motion": "flicker",
+   "lights_out": true,
+   "light": 0.55,
+   "sfx": [
+    "power"
+   ]
+  },
+  {
+   "lines": [
+    "Eleven.",
+    "Twelve.",
+    "Thirteen."
+   ],
+   "prompt": "close-up of bare feet stepping down old wooden stairs, flashlight beam, darkness below",
+   "seed": 52,
+   "motion": "zoom_out",
+   "sfx": [
+    "steps"
+   ]
+  },
+  {
+   "lines": [
+    "Fourteen."
+   ],
+   "prompt": "extreme close-up of terrified face, man with messy black hair and huge wide eyes, mustard yellow t-shirt, sweat drops, mouth open",
+   "seed": 61,
+   "motion": "punch",
+   "flash": true,
+   "pause": 1.0,
+   "sfx": [
+    [
+     "rise",
+     -1.3
+    ],
+    "boom",
+    "stab"
+   ]
+  },
+  {
+   "lines": [
+    "The last stair was warm.",
+    "And it was breathing."
+   ],
+   "prompt": "wooden basement stair made of pale wrinkled skin with a closed eyelid in it, glowing yellow crack, darkness around, nobody",
+   "seed": 77,
+   "motion": "breathe",
+   "sfx": [
+    "breath"
+   ]
+  },
+  {
+   "lines": [
+    "I ran back up, counting every step.",
+    "Thirteen.",
+    "Twelve.",
+    "Eleven."
+   ],
+   "prompt": "man with messy black hair and huge wide eyes, mustard yellow t-shirt, running up wooden stairs towards viewer, screaming, darkness chasing behind him",
+   "seed": 84,
+   "motion": "shake",
+   "sfx": [
+    "run"
+   ]
+  },
+  {
+   "lines": [
+    "But I never reached the door."
+   ],
+   "prompt": "endless wooden staircase going up into darkness, tiny glowing yellow door very far away at the top, small silhouette of a man climbing",
+   "seed": 92,
+   "motion": "zoom_out",
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "lines": [
+    "Then something below me started counting too."
+   ],
+   "prompt": "tall thin shadow demon crouching at the bottom of a dark staircase, faceless black head, tiny white pinpoint eyes, very long bony claws gripping the steps, pitch black",
+   "seed": 1052,
+   "motion": "creep",
+   "speed": 0.8,
+   "sfx": [
+    "heartbeat",
+    "creak"
+   ]
+  },
+  {
+   "lines": [
+    "In my grandmother's voice.",
+    "One."
+   ],
+   "prompt": "pale ghost grandmother face with wide unnatural smile and white empty eyes emerging from pitch black darkness, close-up, grey hair",
+   "seed": 118,
+   "motion": "creep",
+   "speed": 0.8,
+   "pause": 1.0,
+   "sfx": [
+    [
+     "rise",
+     1.4
+    ],
+    [
+     "boom",
+     2.9
+    ],
+    [
+     "stab",
+     2.9
+    ]
+   ]
+  }
+ ]
+}
