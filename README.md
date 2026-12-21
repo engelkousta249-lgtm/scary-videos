@@ -9,15 +9,23 @@ Commands here are capped at 10 minutes, so run `img.py` in the background and po
     mkdir -p /tmp/w && cd /tmp/w            # write story.json here
     T=<repo>/tool
     python3 $T/voice.py                     # prints the duration: aim for 38-58 s
-    nohup python3 $T/img.py story.json > img.log 2>&1 &    # about 3 min a scene
+    nohup python3 $T/img.py story.json > img.log 2>&1 &    # about 3 min a scene, so ~50 min for 16 scenes
     python3 $T/film.py test                 # writes sheet.jpg: look at it
     bash $T/render.sh                       # writes final.mp4, about 1 minute
 
 To redraw a scene: delete its `pN.png`, change its `prompt` or `seed`, run `img.py` again. It skips scenes that already exist.
 
 ## story.json
-See `stories/example-dont-count-the-stairs.json`. 8-10 scenes, each with:
-- `lines`: narration, short sentences. `speed` (0.8 slow - 0.9), `pause` seconds after it.
+See `stories/example-dont-count-the-stairs.json` for the fields (that example is an older, slower video).
+
+What keeps viewers (from a reference short with 500k views):
+- 55-68 seconds, 14-18 scenes, each scene 3-4 seconds. The video cuts between a wide and a close shot every ~1.8 s, and captions show one word at a time.
+- The monster or main threat is on screen in the very first second, and the first line is the hook.
+- Fast narration: leave `speed` at the default 1.0, use short punchy sentences, 1-2 lines per scene.
+- Clean creepy cartoon look, night scenes. Give every scene a `close`: [x, y] point of the most interesting detail (a face, eyes, hands).
+
+Each scene has:
+- `lines`: narration, short sentences. `speed` (default 1.0; 0.85 only for the final line), `pause` seconds after it.
 - `prompt`: under 35 words, subject first, describing ONE clear picture. The comic style is added automatically. Repeat the same character description word for word in each scene. One person a scene. Say "nobody" in empty scenes.
 - `seed`: any number.
 - `motion`: zoom_in, zoom_out, punch (shock), shake (running), breathe, creep (slow dread), flicker.

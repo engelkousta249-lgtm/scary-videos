@@ -1,7 +1,7 @@
 import torch,sys,json,gc,time,os,subprocess
 import pathlib
 M=os.environ.get("SV_MODEL",str(pathlib.Path.home()/"sv-model"));dt=torch.bfloat16
-STYLE="dark horror comic book art, bold black ink outlines, cross-hatching, muted teal shadows, dim sickly yellow light, very dark"
+STYLE="creepy cartoon illustration, clean bold black outlines, flat cel shading, dark navy blue night palette, warm yellow lights, detailed background"
 NEG="photo, photorealistic, 3d render, text, letters, watermark, signature, speech bubble, frame, border, nude, gore, blood, deformed hands, extra fingers, extra limbs, duplicate person, blurry"
 W,H=768,1344
 def enc(jobs):

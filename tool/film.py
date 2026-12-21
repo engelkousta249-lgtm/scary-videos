@@ -20,17 +20,23 @@ D=[(rng.random()*W,rng.random()*H,rng.random()*2+1,rng.random()*6) for _ in rang
 CC={}
 def cap(t):
     if t not in CC:
-        s=C.ImageSurface(C.FORMAT_ARGB32,W,260);c=C.Context(s);c.select_font_face("Anton");c.set_font_size(122);u=t.upper();e=c.text_extents(u)
-        if e[2]>900:c.set_font_size(122*900/e[2]);e=c.text_extents(u)
-        c.move_to(540-e[2]/2-e[0],175);c.text_path(u);c.set_line_join(C.LINE_JOIN_ROUND);c.set_line_width(24);c.set_source_rgb(0,0,0);c.stroke_preserve();c.set_source_rgb(1,1,.96);c.fill()
+        s=C.ImageSurface(C.FORMAT_ARGB32,W,260);c=C.Context(s);c.select_font_face("Anton");c.set_font_size(150);u=t.upper();e=c.text_extents(u)
+        if e[2]>900:c.set_font_size(150*900/e[2]);e=c.text_extents(u)
+        c.move_to(540-e[2]/2-e[0],175);c.text_path(u);c.set_line_join(C.LINE_JOIN_ROUND);c.set_line_width(26);c.set_source_rgb(0,0,0);c.stroke_preserve();c.set_source_rgb(1,1,.96);c.fill()
         a=np.frombuffer(s.get_data(),np.uint8).reshape(260,W,4).astype("f4");CC[t]=(a[:,:,:3],1-a[:,:,3:]/255)
     return CC[t]
 IM={}
 def frame(i,n):
     if i not in IM:IM.clear();IM[i]=load(i)
     a,b=T["scenes"][i];t=n/FPS;g=a+t;d=b-a;q=t/d;z0,z1,cx,cy,sh,fl,wb=MV[i]
-    e=q*q*(3-2*q) if z1<z0 else q**1.3;z=z0+(z1-z0)*e
-    X,Y=cx*W,cy*H;dx=sh*(math.sin(t*17)+.6*math.sin(t*29)) ;dy=sh*(math.sin(t*21+1)+.5*math.sin(t*37))
+    K=max(1,round(d/1.8));L=d/K;k=min(K-1,int(t/L));lt=t-k*L;lq=lt/L
+    if k%2==0:
+        e=lq*lq*(3-2*lq) if z1<z0 else lq;z=z0+(z1-z0)*e*.6+(z1-z0)*.4*(k/K)
+    else:
+        fx,fy=ST[i].get("close",[cx,cy*.85]);X,Y=fx*W,fy*H;z=1.6+.12*lq
+    if k%2==0:X,Y=cx*W,cy*H
+    if lt<.12:z+=.07*(1-lt/.12)
+    dx=sh*(math.sin(t*17)+.6*math.sin(t*29));dy=sh*(math.sin(t*21+1)+.5*math.sin(t*37))
     z=max(z,1+2*sh*1.7/W);tx=np.clip(X*(1-z)+dx,W*(1-z),0);ty=np.clip(Y*(1-z)+dy,H*(1-z),0)
     if wb:
         mx=(x-tx)/z;my=(y-ty)/z;r=np.exp(-(((mx-540)/420)**2+((my-960)/520)**2));k=wb*math.sin(t*2.4)/400
@@ -51,7 +57,7 @@ def frame(i,n):
     o=cv2.add(o,GR[n%6])
     for s,e2,c in T["caps"]:
         if s<=g<e2:
-            p,w=cap(c);u=min(1,(g-s)/.1);oy=int(1290+14*(1-u));o[oy:oy+260]=(o[oy:oy+260]*w+p).astype("u1")
+            p,w=cap(c);u=min(1,(g-s)/.06);oy=int(700+18*(1-u));o[oy:oy+260]=(o[oy:oy+260]*w+p).astype("u1")
     return o
 if __name__=="__main__":
     if sys.argv[1]=="test":
