@@ -1,0 +1,293 @@
+{
+ "slug": "the-bait-of-black-pine-lake",
+ "title": "Every winter, this frozen lake takes one fisherman. This year it took four. #shorts",
+ "scenes": [
+  {
+   "lines": [
+    "Every winter, Black Pine Lake takes one fisherman."
+   ],
+   "prompt": "huge pale lake monster face with glowing white eyes and wide grin of needle teeth staring up through cracked frozen lake ice, close-up, dark water, snowy night",
+   "seed": 131,
+   "motion": "punch",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "close": [
+    0.5,
+    0.45
+   ],
+   "flash": true,
+   "sfx": [
+    "boom"
+   ]
+  },
+  {
+   "lines": [
+    "This winter, it took four."
+   ],
+   "prompt": "four small wooden ice fishing huts on a frozen lake at night, doors hanging open, lanterns glowing inside, nobody, falling snow, dark pine forest",
+   "seed": 202,
+   "motion": "zoom_out",
+   "close": [
+    0.5,
+    0.55
+   ],
+   "sfx": [
+    [
+     "creak",
+     0.5
+    ]
+   ]
+  },
+  {
+   "lines": [
+    "Their huts were empty.",
+    "Lanterns still burning. Lines still in the water."
+   ],
+   "prompt": "inside an empty wooden ice fishing hut, glowing oil lantern, small fishing rod bent down into a round black hole in the ice floor, overturned bucket, nobody",
+   "seed": 303,
+   "motion": "creep",
+   "close": [
+    0.5,
+    0.7
+   ]
+  },
+  {
+   "lines": [
+    "I'm the game warden out here.",
+    "So they sent me."
+   ],
+   "prompt": "serious man with short brown beard, red knit beanie and orange parka, holding a flashlight, standing on a frozen lake at night, snow falling",
+   "seed": 404,
+   "motion": "zoom_in",
+   "close": [
+    0.5,
+    0.35
+   ]
+  },
+  {
+   "lines": [
+    "The old timers gave me one rule.",
+    "Never look down through clear ice."
+   ],
+   "prompt": "creepy old fisherman with frosted white beard and fur hat, hollow staring eyes, raising one finger in warning, close-up portrait, lantern light",
+   "seed": 505,
+   "motion": "zoom_in",
+   "close": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "lines": [
+    "At midnight, a fifth hut lit up.",
+    "Nobody had built it."
+   ],
+   "prompt": "one lonely wooden ice fishing hut in the middle of a vast frozen lake, warm yellow glowing window, nobody, snowy night, dark sky",
+   "seed": 606,
+   "motion": "creep",
+   "close": [
+    0.5,
+    0.55
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "lines": [
+    "Inside, a man sat fishing.",
+    "Back turned to me."
+   ],
+   "prompt": "man in a dark green parka sitting on a bucket fishing at a round ice hole, seen from behind, inside a dim wooden hut, single lantern",
+   "seed": 707,
+   "motion": "creep",
+   "light": 0.8,
+   "close": [
+    0.5,
+    0.45
+   ],
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "lines": [
+    "It was Tom.",
+    "The first man who vanished."
+   ],
+   "prompt": "single pale man in a dark green parka hood, frost on his eyebrows, blank white staring eyes, close-up portrait, lantern light, dark wooden hut",
+   "seed": 818,
+   "motion": "zoom_in",
+   "close": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "lines": [
+    "Then his line went tight.",
+    "Something below was pulling."
+   ],
+   "prompt": "close-up of a fishing rod bending sharply down into a black hole in the ice, taut glowing fishing line, lantern light, nobody",
+   "seed": 909,
+   "motion": "shake",
+   "close": [
+    0.5,
+    0.75
+   ],
+   "sfx": [
+    "thud",
+    [
+     "thud",
+     1.2
+    ]
+   ]
+  },
+  {
+   "lines": [
+    "But Tom wasn't holding the rod.",
+    "The line was tied around him."
+   ],
+   "prompt": "(reuses scene 6 image) man in a dark green parka sitting on a bucket fishing at a round ice hole, seen from behind, inside a dim wooden hut, single lantern",
+   "seed": 1020,
+   "motion": "zoom_in",
+   "close": [
+    0.55,
+    0.6
+   ],
+   "sfx": [
+    [
+     "rise",
+     1.0
+    ]
+   ]
+  },
+  {
+   "lines": [
+    "He wasn't fishing.",
+    "He was the bait."
+   ],
+   "prompt": "extreme close-up of terrified man with short brown beard and red knit beanie, orange parka, huge wide eyes, mouth open, frost on face",
+   "seed": 1111,
+   "motion": "punch",
+   "flash": true,
+   "pause": 0.6,
+   "close": [
+    0.5,
+    0.4
+   ],
+   "sfx": [
+    "boom",
+    "stab"
+   ]
+  },
+  {
+   "lines": [
+    "I ran.",
+    "Behind me, the ice started to crack."
+   ],
+   "prompt": "man with short brown beard, red knit beanie and orange parka running across a frozen lake towards viewer, screaming, big cracks spreading in the ice behind him, night",
+   "seed": 1212,
+   "motion": "shake",
+   "close": [
+    0.5,
+    0.35
+   ],
+   "sfx": [
+    "run"
+   ]
+  },
+  {
+   "lines": [
+    "Then the ice under my boots turned clear."
+   ],
+   "prompt": "looking straight down through clear black lake ice, one enormous pale glowing eye opening beneath the ice, snow on the surface, nobody",
+   "seed": 1313,
+   "motion": "creep",
+   "light": 0.8,
+   "close": [
+    0.5,
+    0.5
+   ],
+   "sfx": [
+    "breath"
+   ]
+  },
+  {
+   "lines": [
+    "It was huge.",
+    "And it was smiling."
+   ],
+   "prompt": "huge pale lake monster face beneath clear ice, wide grin of long thin needle teeth, glowing white eyes, dark water, bubbles, nobody",
+   "seed": 1414,
+   "motion": "breathe",
+   "close": [
+    0.5,
+    0.55
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "lines": [
+    "Now I know why the lanterns stay lit.",
+    "It isn't catching fishermen."
+   ],
+   "prompt": "row of small glowing ice fishing huts on a frozen lake seen from far away, a gigantic dark shadow of a creature under the ice beneath them, snowy night",
+   "seed": 1515,
+   "motion": "zoom_out",
+   "close": [
+    0.5,
+    0.65
+   ]
+  },
+  {
+   "lines": [
+    "It's catching whoever comes looking for them."
+   ],
+   "prompt": "long thin pale webbed monster hand rising out of a round black ice hole, glowing fishing line wrapped around its fingers, lantern light, nobody",
+   "seed": 1616,
+   "motion": "creep",
+   "speed": 0.9,
+   "close": [
+    0.5,
+    0.55
+   ],
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "lines": [
+    "This morning, I woke up in hut six.",
+    "With a line around my chest."
+   ],
+   "prompt": "frozen man with short brown beard, red knit beanie and orange parka, glowing white empty eyes, frost on face, glowing yellow rope tied around his chest, sitting in dark wooden hut, close-up",
+   "seed": 1727,
+   "motion": "creep",
+   "speed": 0.85,
+   "pause": 1.0,
+   "close": [
+    0.5,
+    0.4
+   ],
+   "sfx": [
+    [
+     "rise",
+     1.5
+    ],
+    [
+     "boom",
+     2.8
+    ],
+    [
+     "stab",
+     2.8
+    ]
+   ]
+  }
+ ]
+}
