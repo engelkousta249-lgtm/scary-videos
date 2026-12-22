@@ -1,0 +1,364 @@
+{
+ "slug": "mile-thirteen",
+ "title": "Never stop for the hitchhiker at mile thirteen. #shorts",
+ "scenes": [
+  {
+   "lines": [
+    "Never stop for the hitchhiker at mile thirteen."
+   ],
+   "prompt": "impossibly tall thin gray figure with long arms, glowing white eyes like headlights, wide-brimmed hat, thumb out, standing beside an empty desert highway at night, close-up, starry sky",
+   "seed": 11,
+   "motion": "punch",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "close": [
+    0.5,
+    0.3
+   ],
+   "flash": true,
+   "sfx": [
+    "boom"
+   ]
+  },
+  {
+   "lines": [
+    "Three drivers stopped this month.",
+    "None of them arrived."
+   ],
+   "prompt": "three abandoned cars on an empty desert highway at night, doors open, headlights on, nobody, cactus silhouettes",
+   "seed": 22,
+   "motion": "zoom_out",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "close": [
+    0.5,
+    0.6
+   ],
+   "sfx": [
+    [
+     "creak",
+     0.5
+    ]
+   ]
+  },
+  {
+   "lines": [
+    "Their cars were found running.",
+    "Seats empty."
+   ],
+   "prompt": "inside an empty car at night, glowing dashboard, keys in ignition, empty driver seat, desert road through windshield, nobody",
+   "seed": 33,
+   "motion": "creep",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "close": [
+    0.5,
+    0.6
+   ]
+  },
+  {
+   "lines": [
+    "I drive the tow truck out here.",
+    "So I haul them back."
+   ],
+   "prompt": "tired man with gray mustache, red trucker cap and denim jacket, standing beside a yellow tow truck on a desert highway at night, holding a flashlight",
+   "seed": 44,
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "close": [
+    0.5,
+    0.35
+   ]
+  },
+  {
+   "lines": [
+    "In every car, the passenger seat was pushed back."
+   ],
+   "prompt": "empty car passenger seat pushed all the way back, long scratch marks on the seat, dark car interior at night, nobody",
+   "seed": 55,
+   "motion": "creep",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "close": [
+    0.5,
+    0.55
+   ],
+   "sfx": [
+    [
+     "heartbeat",
+     0.3
+    ]
+   ]
+  },
+  {
+   "lines": [
+    "Like someone very tall had been sitting there."
+   ],
+   "prompt": "huge long shadow of a tall thin figure stretched across an empty car interior at night, moonlight, nobody",
+   "seed": 66,
+   "motion": "breathe",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "close": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "A waitress at the diner warned me.",
+    "It doesn't want a ride. It wants a driver."
+   ],
+   "prompt": "wrinkled elderly waitress about eighty years old, gray hair bun, dark circles, hollow frightened eyes, raising one bony finger in warning, close-up portrait, dim diner at night",
+   "seed": 707,
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "close": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "lines": [
+    "Tonight, I towed car number four.",
+    "Mile thirteen. Two in the morning."
+   ],
+   "prompt": "yellow tow truck pulling a small car along an empty desert highway at night, headlights glowing, full moon",
+   "seed": 88,
+   "motion": "zoom_out",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "close": [
+    0.5,
+    0.5
+   ],
+   "light": 0.6
+  },
+  {
+   "lines": [
+    "Then my headlights caught him.",
+    "Standing by the road. Thumb out."
+   ],
+   "prompt": "impossibly tall thin gray figure with long arms, glowing white eyes like headlights, wide-brimmed hat, standing far away at the edge of a desert highway lit by headlights, thumb out, night",
+   "seed": 99,
+   "motion": "creep",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "close": [
+    0.5,
+    0.4
+   ],
+   "sfx": [
+    "rise"
+   ]
+  },
+  {
+   "lines": [
+    "I didn't stop.",
+    "I floored it."
+   ],
+   "prompt": "tired man with gray mustache, red trucker cap and denim jacket, terrified, gripping a steering wheel with both hands, wide eyes, dark truck cab at night, close-up",
+   "seed": 110,
+   "motion": "shake",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "close": [
+    0.5,
+    0.4
+   ],
+   "sfx": [
+    "run"
+   ]
+  },
+  {
+   "lines": [
+    "A mile later, there he was again.",
+    "Same spot. Same thumb."
+   ],
+   "prompt": "impossibly tall thin gray figure with long arms, glowing white eyes like headlights, wide-brimmed hat, thumb out, beside a short white roadside post on a desert highway at night, headlights glowing on him",
+   "seed": 121,
+   "motion": "punch",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "close": [
+    0.5,
+    0.3
+   ],
+   "sfx": [
+    "thud"
+   ]
+  },
+  {
+   "lines": [
+    "Every mile was mile thirteen."
+   ],
+   "prompt": "endless straight desert highway at night with a row of identical short white roadside posts, tiny tall figure by each one, full moon",
+   "seed": 132,
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "close": [
+    0.5,
+    0.5
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "lines": [
+    "Then the radio whispered.",
+    "You don't have to stop. I'm already in."
+   ],
+   "prompt": "old truck dashboard radio glowing eerie green in the dark, close-up, faint long gray fingers reaching toward the knob",
+   "seed": 143,
+   "motion": "flicker",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "close": [
+    0.5,
+    0.5
+   ],
+   "lights_out": true,
+   "sfx": [
+    [
+     "power",
+     0.2
+    ]
+   ]
+  },
+  {
+   "lines": [
+    "The passenger seat creaked.",
+    "And slid slowly back."
+   ],
+   "prompt": "empty truck passenger seat in the dark, nobody sitting, long thin gray monster fingers with claws gripping the seat edge, dark cab interior, night",
+   "seed": 1414,
+   "motion": "creep",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "close": [
+    0.5,
+    0.55
+   ],
+   "light": 0.5,
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "lines": [
+    "I kept my eyes on the road.",
+    "I never looked."
+   ],
+   "prompt": "tired man with gray mustache, red trucker cap and denim jacket, sweating, eyes staring straight ahead, reflection of two glowing white eyes in the rearview mirror behind him, dark cab, close-up",
+   "seed": 165,
+   "motion": "breathe",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "close": [
+    0.5,
+    0.4
+   ],
+   "sfx": [
+    "breath"
+   ]
+  },
+  {
+   "lines": [
+    "At dawn, they found my truck.",
+    "Engine running. Seats empty."
+   ],
+   "prompt": "empty yellow tow truck parked on a desert highway at dawn, driver door open, engine smoke, nobody, orange sky",
+   "seed": 176,
+   "motion": "zoom_out",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "close": [
+    0.5,
+    0.55
+   ],
+   "pause": 0.5
+  },
+  {
+   "lines": [
+    "Now I'm the one standing out here.",
+    "Thumb out."
+   ],
+   "prompt": "creepy gray-skinned ghost man with gray mustache, red trucker cap and denim jacket, glowing white eyes without pupils, thumb out, beside a desert highway at night, close-up",
+   "seed": 1616,
+   "motion": "punch",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "close": [
+    0.5,
+    0.35
+   ],
+   "flash": true,
+   "sfx": [
+    "boom",
+    "stab"
+   ]
+  },
+  {
+   "lines": [
+    "Please. Don't stop."
+   ],
+   "prompt": "ghostly gray-skinned man with gray mustache, red trucker cap and denim jacket, glowing white eyes without pupils, standing alone beside a dark desert highway at night, thumb out, distant headlights",
+   "seed": 1717,
+   "motion": "creep",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "close": [
+    0.5,
+    0.35
+   ],
+   "speed": 0.85,
+   "pause": 1.0,
+   "sfx": [
+    [
+     "rise",
+     0.5
+    ]
+   ]
+  }
+ ]
+}
