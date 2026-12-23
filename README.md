@@ -15,6 +15,9 @@ Commands here are capped at 10 minutes, so run `img.py` in the background and po
 
 To redraw a scene: delete its `pN.png`, change its `prompt` or `seed`, run `img.py` again. It skips scenes that already exist.
 
+## Ideas from En
+`ideas` in `posted.json` lists story ideas En sent, each in a file under `ideas/`. Make the first one before writing a new story, then remove it from the list.
+
 ## story.json
 See `stories/example-dont-count-the-stairs.json` for the fields (that example is an older, slower video).
 
@@ -22,7 +25,8 @@ What keeps viewers (from a reference short with 500k views):
 - 55-68 seconds, 14-18 scenes, each scene 3-4 seconds. The video cuts between a wide and a close shot every ~1.8 s, and captions show one word at a time.
 - The monster or main threat is on screen in the very first second, and the first line is the hook.
 - Fast narration: leave `speed` at the default 1.0, use short punchy sentences, 1-2 lines per scene.
-- Clean creepy cartoon look, night scenes. Give every scene a `close`: [x, y] point of the most interesting detail (a face, eyes, hands).
+- Realistic cinematic 3D look (like a horror film made in Unreal Engine), dark scenes; `img.py` adds this style. Give every scene a `close`: [x, y] point of the most interesting detail (a face, eyes, hands).
+- Images cannot show readable text (a phone screen, a sign): say it in the narration instead.
 
 Each scene has:
 - `lines`: narration, short sentences. `speed` (default 1.0; 0.85 only for the final line), `pause` seconds after it.

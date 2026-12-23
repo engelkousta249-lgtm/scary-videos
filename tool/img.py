@@ -1,8 +1,8 @@
 import torch,sys,json,gc,time,os,subprocess
 import pathlib
 M=os.environ.get("SV_MODEL",str(pathlib.Path.home()/"sv-model"));dt=torch.bfloat16
-STYLE="creepy cartoon illustration, clean bold black outlines, flat cel shading, dark navy blue night palette, warm yellow lights, detailed background"
-NEG="photo, photorealistic, 3d render, text, letters, watermark, signature, speech bubble, frame, border, nude, gore, blood, deformed hands, extra fingers, extra limbs, duplicate person, blurry"
+STYLE="cinematic 3d animated horror film still, unreal engine 5 render, realistic cg character, detailed skin, dark moody color grading, volumetric fog, dramatic shadows, dim practical lights"
+NEG="cartoon, cute, chibi, big eyes, anime, line art, 2d, flat, oversaturated, text, letters, watermark, signature, speech bubble, frame, border, nude, gore, blood, deformed hands, extra fingers, extra limbs, duplicate person, blurry"
 W,H=768,1344
 def enc(jobs):
     from diffusers import StableDiffusionXLPipeline as P
