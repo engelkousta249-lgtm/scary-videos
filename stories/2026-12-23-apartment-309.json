@@ -1,0 +1,368 @@
+{
+ "slug": "apartment-309",
+ "title": "Every night at 3:17 AM, my phone calls me. #shorts",
+ "scenes": [
+  {
+   "lines": [
+    "Every night at 3:17, my phone rings.",
+    "The call comes from my own number."
+   ],
+   "prompt": "grainy black and white security camera view from the ceiling of a dim apartment hallway, a lone man in a gray hoodie standing still facing a door",
+   "seed": 453,
+   "motion": "punch",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "close": [
+    0.5,
+    0.3
+   ],
+   "flash": true,
+   "sfx": [
+    "boom"
+   ]
+  },
+  {
+   "lines": [
+    "New apartment. 309.",
+    "Cheap rent. Half the building empty."
+   ],
+   "prompt": "young man with short messy brown hair, light stubble, gray hoodie and black sweatpants, carrying a cardboard box down a long dim old apartment hallway with flickering ceiling lights",
+   "seed": 317,
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "close": [
+    0.5,
+    0.35
+   ]
+  },
+  {
+   "lines": [
+    "First night. 3:17. My phone lit up.",
+    "My own number."
+   ],
+   "prompt": "young man with short messy brown hair, light stubble, gray hoodie and black sweatpants, lying in bed in a dark bedroom, face lit by a glowing phone in his hand, close-up",
+   "seed": 334,
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "close": [
+    0.5,
+    0.4
+   ],
+   "sfx": [
+    [
+     "power",
+     0.2
+    ]
+   ]
+  },
+  {
+   "lines": [
+    "I answered.",
+    "Nobody spoke. Just breathing."
+   ],
+   "prompt": "young man with short messy brown hair, light stubble, gray hoodie and black sweatpants, holding a phone to his ear in a dark bedroom, worried eyes, close-up",
+   "seed": 351,
+   "motion": "breathe",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "close": [
+    0.5,
+    0.4
+   ],
+   "sfx": [
+    "breath"
+   ]
+  },
+  {
+   "lines": [
+    "A glitch, I thought.",
+    "It called every night."
+   ],
+   "prompt": "glowing smartphone on a wooden nightstand in a dark bedroom, faint blue light, nobody",
+   "seed": 368,
+   "motion": "creep",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "close": [
+    0.5,
+    0.55
+   ],
+   "light": 0.5
+  },
+  {
+   "lines": [
+    "Every morning, my locked bedroom door",
+    "was open. Just a crack."
+   ],
+   "prompt": "closed dark wooden bedroom door in an empty pitch dark room, faint cold light under the door, no people, empty",
+   "seed": 1555,
+   "motion": "creep",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "close": [
+    0.5,
+    0.5
+   ],
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "lines": [
+    "Night five, a voice whispered.",
+    "Don't open your bedroom door."
+   ],
+   "prompt": "young man with short messy brown hair, light stubble, gray hoodie and black sweatpants, terrified, pressing a phone to his ear in a dark bedroom, wide eyes, close-up",
+   "seed": 402,
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "close": [
+    0.5,
+    0.4
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "lines": [
+    "Then three slow knocks.",
+    "From the hallway."
+   ],
+   "prompt": "closed wooden bedroom door seen from inside a dark empty room, bright strip of light under the door broken by two feet shadows, no people",
+   "seed": 1419,
+   "motion": "punch",
+   "focus": [
+    0.5,
+    0.8
+   ],
+   "close": [
+    0.5,
+    0.8
+   ],
+   "sfx": [
+    [
+     "knock",
+     0.4
+    ],
+    [
+     "knock",
+     1.1
+    ],
+    [
+     "knock",
+     1.8
+    ]
+   ]
+  },
+  {
+   "lines": [
+    "I checked the hallway camera."
+   ],
+   "prompt": "old security monitor glowing in a dark cramped office, grainy black and white hallway image on the screen, nobody",
+   "seed": 436,
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "close": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "3:17. A man stood outside my door."
+   ],
+   "prompt": "grainy black and white security camera view from the ceiling of a dim apartment hallway, a lone man in a gray hoodie standing still facing a door",
+   "seed": 453,
+   "motion": "creep",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "close": [
+    0.5,
+    0.55
+   ],
+   "sfx": [
+    "rise"
+   ]
+  },
+  {
+   "lines": [
+    "He had my face.",
+    "My clothes."
+   ],
+   "prompt": "pale double of a young man with short messy brown hair, light stubble, gray hoodie and black sweatpants, black hollow eyes, staring straight into the camera, grainy security camera look, close-up",
+   "seed": 470,
+   "motion": "punch",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "close": [
+    0.5,
+    0.35
+   ],
+   "flash": true,
+   "sfx": [
+    "stab"
+   ]
+  },
+  {
+   "lines": [
+    "But at 3:17, I was inside. On the phone."
+   ],
+   "prompt": "young man with short messy brown hair, light stubble, gray hoodie and black sweatpants, sitting frozen on the edge of his bed in a dark bedroom, staring at the closed bedroom door",
+   "seed": 487,
+   "motion": "creep",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "close": [
+    0.5,
+    0.4
+   ],
+   "light": 0.5,
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "lines": [
+    "Tonight it rang again.",
+    "My own voice. Crying."
+   ],
+   "prompt": "young man with short messy brown hair, light stubble, gray hoodie and black sweatpants, shaking, holding a glowing phone close to his face in a dark bedroom, tears in his eyes, close-up",
+   "seed": 504,
+   "motion": "breathe",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "close": [
+    0.5,
+    0.4
+   ],
+   "sfx": [
+    "breath"
+   ]
+  },
+  {
+   "lines": [
+    "Daniel, please.",
+    "I've been trapped in here for three days."
+   ],
+   "prompt": "glowing smartphone on a wooden nightstand in a dark bedroom, faint blue light, nobody",
+   "seed": 368,
+   "motion": "creep",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "close": [
+    0.5,
+    0.5
+   ],
+   "light": 0.5
+  },
+  {
+   "lines": [
+    "Three knocks.",
+    "Then silence."
+   ],
+   "prompt": "closed wooden bedroom door seen from inside a dark empty room, bright strip of light under the door broken by two feet shadows, no people",
+   "seed": 1419,
+   "motion": "breathe",
+   "focus": [
+    0.5,
+    0.7
+   ],
+   "close": [
+    0.5,
+    0.7
+   ],
+   "sfx": [
+    [
+     "knock",
+     0.2
+    ],
+    [
+     "knock",
+     0.8
+    ],
+    [
+     "knock",
+     1.4
+    ]
+   ],
+   "pause": 0.6
+  },
+  {
+   "lines": [
+    "The handle started turning.",
+    "By itself."
+   ],
+   "prompt": "closed dark wooden bedroom door in an empty pitch dark room, faint cold light under the door, no people, empty",
+   "seed": 1555,
+   "motion": "flicker",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "close": [
+    0.5,
+    0.5
+   ],
+   "lights_out": true,
+   "sfx": [
+    "creak",
+    "rise"
+   ]
+  },
+  {
+   "lines": [
+    "Call connected. 3:17 AM."
+   ],
+   "prompt": "old security monitor glowing in a dark cramped office, grainy black and white hallway image on the screen, nobody",
+   "seed": 436,
+   "motion": "zoom_out",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "close": [
+    0.5,
+    0.6
+   ],
+   "speed": 0.85,
+   "pause": 1.2,
+   "sfx": [
+    [
+     "boom",
+     0.2
+    ]
+   ]
+  }
+ ]
+}
