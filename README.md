@@ -9,7 +9,7 @@ Commands here are capped at 10 minutes, so run `img.py` in the background and po
     mkdir -p /tmp/w && cd /tmp/w            # write story.json here
     T=<repo>/tool
     python3 $T/voice.py                     # prints the duration: aim for 38-58 s
-    nohup python3 $T/img.py story.json > img.log 2>&1 &    # about 3 min a scene, so ~50 min for 16 scenes
+    nohup sh -c "python3 $T/img.py story.json enc && python3 $T/img.py story.json unet && python3 $T/img.py story.json vae" > img.log 2>&1 &    # about 2 min a scene; run the three steps this way (one process for all three gets killed for lack of memory)
     python3 $T/film.py test                 # writes sheet.jpg: look at it
     bash $T/render.sh                       # writes final.mp4, about 1 minute
 
