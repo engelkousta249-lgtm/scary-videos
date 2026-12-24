@@ -1,0 +1,350 @@
+{
+ "slug": "the-last-keeper",
+ "title": "Never let the lighthouse go dark. That was the only rule. #shorts",
+ "scenes": [
+  {
+   "lines": [
+    "Never let the lighthouse go dark.",
+    "That was the only rule."
+   ],
+   "prompt": "tall pale gaunt faceless figure with long thin arms standing on black sea rocks at night in a storm, lighthouse beam sweeping across it, crashing waves",
+   "seed": 911,
+   "motion": "punch",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "close": [
+    0.5,
+    0.35
+   ],
+   "flash": true,
+   "sfx": [
+    "boom"
+   ]
+  },
+  {
+   "lines": [
+    "I took the keeper job on a rock island.",
+    "No signal. No boat for weeks."
+   ],
+   "prompt": "bearded man in his forties with a dark wool cap and a yellow raincoat carrying a duffel bag up a wet stone path toward a tall old lighthouse, gray stormy sea behind",
+   "seed": 212,
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "close": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "lines": [
+    "The old keeper left a note on the lamp.",
+    "Keep it turning. Whatever you see."
+   ],
+   "prompt": "bearded man in his forties with a dark wool cap and a yellow raincoat standing in a lighthouse lamp room beside a huge glowing glass lens, worried face, close-up",
+   "seed": 233,
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "close": [
+    0.5,
+    0.4
+   ],
+   "sfx": [
+    [
+     "creak",
+     0.3
+    ]
+   ]
+  },
+  {
+   "lines": [
+    "First night, I saw someone.",
+    "Down on the rocks."
+   ],
+   "prompt": "bearded man in his forties with a dark wool cap and a yellow raincoat looking down through a rain streaked window at night, face lit by a sweeping white beam, close-up",
+   "seed": 254,
+   "motion": "creep",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "close": [
+    0.5,
+    0.4
+   ],
+   "sfx": [
+    "rise"
+   ]
+  },
+  {
+   "lines": [
+    "Tall. Pale. Standing in the waves.",
+    "Facing the tower."
+   ],
+   "prompt": "tall pale gaunt faceless figure with long thin arms standing in crashing waves on black rocks at night, looking up, lit by a cold white beam",
+   "seed": 275,
+   "motion": "creep",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "close": [
+    0.5,
+    0.35
+   ],
+   "light": 0.5
+  },
+  {
+   "lines": [
+    "The beam passed. Gone.",
+    "The beam came back. Closer."
+   ],
+   "prompt": "tall pale gaunt faceless figure with long thin arms standing at the bottom of a wet rocky cliff at night, harsh white light beam on it, rain",
+   "seed": 296,
+   "motion": "punch",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "close": [
+    0.5,
+    0.35
+   ],
+   "flash": true,
+   "sfx": [
+    "stab"
+   ]
+  },
+  {
+   "lines": [
+    "Second night, there were three."
+   ],
+   "prompt": "tall pale gaunt faceless figure with long thin arms standing in crashing waves on black rocks at night, looking up, lit by a cold white beam",
+   "seed": 275,
+   "motion": "zoom_out",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "close": [
+    0.5,
+    0.45
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "lines": [
+    "Night four, the storm killed the power."
+   ],
+   "prompt": "dark lighthouse lamp room with a huge unlit glass lens, rain on the windows, lightning outside, nobody",
+   "seed": 338,
+   "motion": "flicker",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "close": [
+    0.5,
+    0.5
+   ],
+   "lights_out": true,
+   "sfx": [
+    "power"
+   ]
+  },
+  {
+   "lines": [
+    "The generator was outside.",
+    "Past the rocks."
+   ],
+   "prompt": "bearded man in his forties with a dark wool cap and a yellow raincoat running through heavy rain at night holding a flashlight, rocky island path, lighthouse dark behind him",
+   "seed": 359,
+   "motion": "shake",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "close": [
+    0.5,
+    0.35
+   ],
+   "sfx": [
+    "run"
+   ]
+  },
+  {
+   "lines": [
+    "In the dark, bare feet slapped the stone behind me."
+   ],
+   "prompt": "empty wet stone path at night, dropped flashlight on the ground, rain, long thin shadow, no people",
+   "seed": 3801,
+   "motion": "creep",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "close": [
+    0.5,
+    0.6
+   ],
+   "light": 0.5,
+   "sfx": [
+    "steps"
+   ]
+  },
+  {
+   "lines": [
+    "I pulled the cord. The engine roared.",
+    "The light came back."
+   ],
+   "prompt": "bearded man in his forties with a dark wool cap and a yellow raincoat pulling the cord of an old generator in a cramped wooden shed, sweating, terrified, close-up",
+   "seed": 401,
+   "motion": "punch",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "close": [
+    0.5,
+    0.4
+   ],
+   "sfx": [
+    "boom"
+   ]
+  },
+  {
+   "lines": [
+    "Every figure was staring up.",
+    "At the lamp room."
+   ],
+   "prompt": "tall pale gaunt faceless figures on black rocks looking up at a glowing lighthouse tower at night, view from below, storm",
+   "seed": 422,
+   "motion": "zoom_out",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "close": [
+    0.5,
+    0.3
+   ],
+   "sfx": [
+    "rise"
+   ]
+  },
+  {
+   "lines": [
+    "The old keeper's logbook. Last page."
+   ],
+   "prompt": "bearded man in his forties with a dark wool cap and a yellow raincoat reading an old leather logbook by lantern light at a wooden desk inside a lighthouse, close-up",
+   "seed": 443,
+   "motion": "breathe",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "close": [
+    0.5,
+    0.45
+   ],
+   "sfx": [
+    "breath"
+   ]
+  },
+  {
+   "lines": [
+    "They are the keepers before us.",
+    "They are not coming in.",
+    "They are warning you."
+   ],
+   "prompt": "old open leather book on a wooden desk, lantern beside it, dark room, no people, empty",
+   "seed": 4641,
+   "motion": "creep",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "close": [
+    0.5,
+    0.55
+   ],
+   "light": 0.5
+  },
+  {
+   "lines": [
+    "Warning me about what?",
+    "Then I saw the window."
+   ],
+   "prompt": "bearded man in his forties with a dark wool cap and a yellow raincoat frozen in front of a dark lighthouse window, his reflection in the glass, a tall pale shape in the reflection behind him",
+   "seed": 485,
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "close": [
+    0.5,
+    0.4
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "lines": [
+    "The light was never keeping them out.",
+    "It was keeping something in."
+   ],
+   "prompt": "tall pale gaunt faceless figure with long thin arms standing behind a huge glowing glass lens in a dark lighthouse lamp room, nobody else",
+   "seed": 506,
+   "motion": "creep",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "close": [
+    0.5,
+    0.35
+   ],
+   "light": 0.5,
+   "sfx": [
+    "rise"
+   ]
+  },
+  {
+   "lines": [
+    "And for four minutes tonight,",
+    "the light was off."
+   ],
+   "prompt": "tall pale gaunt faceless creature with long thin arms reaching forward in a dark lighthouse stairwell, close-up",
+   "seed": 5271,
+   "motion": "punch",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "close": [
+    0.5,
+    0.3
+   ],
+   "flash": true,
+   "speed": 0.85,
+   "pause": 1.2,
+   "sfx": [
+    [
+     "boom",
+     0.2
+    ]
+   ]
+  }
+ ]
+}
