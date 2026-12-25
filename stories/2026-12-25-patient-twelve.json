@@ -1,0 +1,353 @@
+{
+ "slug": "patient-twelve",
+ "title": "The sleep clinic camera showed something standing over patient twelve. #shorts",
+ "scenes": [
+  {
+   "lines": [
+    "Every night, the camera showed something standing over patient twelve."
+   ],
+   "prompt": "tall thin gray creature with a long neck and no face bending over a sleeping man in a hospital bed, dark sleep lab room, green night vision glow",
+   "seed": 1201,
+   "motion": "punch",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "close": [
+    0.5,
+    0.35
+   ],
+   "flash": true,
+   "sfx": [
+    "boom"
+   ]
+  },
+  {
+   "lines": [
+    "I work nights at a sleep clinic.",
+    "I watch people sleep. Through cameras."
+   ],
+   "prompt": "young woman with short black hair in navy blue scrubs sitting at a desk of glowing monitors in a dark clinic control room at night, plain scrubs without badges, face lit by screens",
+   "seed": 2202,
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "close": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "lines": [
+    "Patient twelve hadn't slept in a year.",
+    "He said something stands over him."
+   ],
+   "prompt": "gaunt pale man in his fifties with gray stubble and sensor wires on his head sitting on the edge of a hospital bed, hollow tired eyes, dim room",
+   "seed": 1203,
+   "motion": "creep",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "close": [
+    0.5,
+    0.32
+   ],
+   "sfx": [
+    [
+     "creak",
+     0.3
+    ]
+   ]
+  },
+  {
+   "lines": [
+    "Two a.m. The monitor flickered."
+   ],
+   "prompt": "young woman with short black hair in navy blue scrubs leaning toward a glowing monitor in a dark control room, wide frightened eyes, close-up",
+   "seed": 1204,
+   "motion": "flicker",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "close": [
+    0.5,
+    0.38
+   ],
+   "sfx": [
+    "rise"
+   ]
+  },
+  {
+   "lines": [
+    "Something tall was bent over his bed.",
+    "Its head an inch from his face."
+   ],
+   "prompt": "hospital bed with a sleeping man under a blanket, a tall thin gray creature with a long neck and no face bent low over him, side view, dark sleep lab, cold light",
+   "seed": 2205,
+   "motion": "creep",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "close": [
+    0.5,
+    0.4
+   ],
+   "light": 0.5,
+   "sfx": [
+    "breath"
+   ]
+  },
+  {
+   "lines": [
+    "I ran in. Lights on.",
+    "Nothing. Just him, asleep."
+   ],
+   "prompt": "gaunt pale man in his fifties with gray stubble and sensor wires on his head asleep in a hospital bed, small clinic bedroom with lights on, nobody else",
+   "seed": 1206,
+   "motion": "zoom_out",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "close": [
+    0.5,
+    0.4
+   ],
+   "sfx": [
+    "steps"
+   ]
+  },
+  {
+   "lines": [
+    "Back at my desk, it was there again.",
+    "Closer."
+   ],
+   "prompt": "tall thin gray creature with a long neck and no face standing beside a hospital bed in a dark sleep lab, turned toward the viewer, green night vision glow",
+   "seed": 1207,
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "close": [
+    0.5,
+    0.3
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "lines": [
+    "Then it looked up.",
+    "Right into the camera."
+   ],
+   "prompt": "close-up of a tall thin gray creature with no face looking straight at the viewer, smooth gray skin, dark room, green night vision glow",
+   "seed": 1208,
+   "motion": "punch",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "close": [
+    0.5,
+    0.4
+   ],
+   "flash": true,
+   "sfx": [
+    "stab"
+   ]
+  },
+  {
+   "lines": [
+    "The power cut out."
+   ],
+   "prompt": "empty dark clinic control room, black switched off monitors, empty office chair, faint red emergency light, no people, nobody",
+   "seed": 2209,
+   "motion": "flicker",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "close": [
+    0.5,
+    0.55
+   ],
+   "lights_out": true,
+   "sfx": [
+    "power"
+   ]
+  },
+  {
+   "lines": [
+    "In the dark, I heard breathing.",
+    "Not from his room. From behind me."
+   ],
+   "prompt": "young woman with short black hair in navy blue scrubs frozen in a pitch dark room, face lit from below by a small flashlight, terrified, close-up",
+   "seed": 1210,
+   "motion": "creep",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "close": [
+    0.5,
+    0.38
+   ],
+   "light": 0.5,
+   "sfx": [
+    "breath"
+   ]
+  },
+  {
+   "lines": [
+    "The backup lights came on.",
+    "His bed was empty."
+   ],
+   "prompt": "empty hospital bed with loose sensor wires hanging off it in a dim clinic bedroom, pillow dented, nobody",
+   "seed": 1211,
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "close": [
+    0.5,
+    0.5
+   ],
+   "sfx": [
+    "thud"
+   ]
+  },
+  {
+   "lines": [
+    "I found him in the parking lot.",
+    "Wide awake. Smiling.",
+    "He said, thank you for watching."
+   ],
+   "prompt": "gaunt pale man in his fifties with gray stubble standing alone in an empty parking lot at night under a single street lamp, calm smile, fog",
+   "seed": 1212,
+   "motion": "creep",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "close": [
+    0.5,
+    0.3
+   ],
+   "sfx": [
+    "rise"
+   ]
+  },
+  {
+   "lines": [
+    "His file said he used to work here.",
+    "As the night technician."
+   ],
+   "prompt": "closed brown paper file folder lying on an empty wooden desk under a desk lamp, coffee mug, dark room, still life, no people, nobody",
+   "seed": 2213,
+   "motion": "breathe",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "close": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "He didn't come for help.",
+    "He came to pass it on."
+   ],
+   "prompt": "young woman with short black hair in navy blue scrubs staring at a glowing monitor in a dark control room, face pale with horror, close-up",
+   "seed": 1214,
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "close": [
+    0.5,
+    0.38
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "lines": [
+    "It doesn't follow the sleeper.",
+    "It follows whoever watches."
+   ],
+   "prompt": "tall thin gray creature with a long neck and no face standing behind an empty office chair in front of glowing monitors, dark control room",
+   "seed": 1215,
+   "motion": "creep",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "close": [
+    0.5,
+    0.3
+   ],
+   "light": 0.5,
+   "sfx": [
+    "rise"
+   ]
+  },
+  {
+   "lines": [
+    "Now I can't sleep either.",
+    "It's always standing over me."
+   ],
+   "prompt": "young woman with short black hair in navy blue scrubs lying in bed at night with eyes wide open, terrified, dark bedroom, tall thin shadow on the wall above her",
+   "seed": 1216,
+   "motion": "creep",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "close": [
+    0.5,
+    0.4
+   ],
+   "light": 0.5,
+   "sfx": [
+    "breath"
+   ]
+  },
+  {
+   "lines": [
+    "And you just watched it too."
+   ],
+   "prompt": "extreme close-up of a tall thin gray creature with no face leaning toward the viewer out of darkness, smooth gray skin, cold light",
+   "seed": 1217,
+   "motion": "punch",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "close": [
+    0.5,
+    0.4
+   ],
+   "flash": true,
+   "speed": 0.85,
+   "pause": 1.2,
+   "sfx": [
+    [
+     "boom",
+     0.2
+    ]
+   ]
+  }
+ ]
+}
