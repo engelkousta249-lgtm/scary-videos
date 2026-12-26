@@ -22,7 +22,7 @@ To redraw a scene: delete its `pN.png`, change its `prompt` or `seed`, run `img.
 See `stories/example-dont-count-the-stairs.json` for the fields (that example is an older, slower video).
 
 What keeps viewers (from En's own short, our best so far; frames from it are in `reference/en-best-short-frames.jpg`: look at them before writing):
-- Look: flat vector 2D motion-graphics style (like an After Effects explainer), deep navy night palette, simple cartoon characters with small dot eyes; `img.py` adds this style. NOT realistic 3D.
+- Look: stylized 3D animated-film style (like a CGI animated horror movie), deep navy night palette, expressive 3D characters, creepy not cute; `img.py` adds this style. En asked for 3D on 2026-12-26. NOT photorealistic and NOT flat 2D.
 - About 60 seconds, 16-20 scenes of about 3 seconds each. The video cuts between a wide and a close shot every ~1.8 s.
 - Captions are small white bold words, 1-3 at a time, near the bottom, with the longest word in red (`film.py` does this).
 - Narration talks to the viewer in second person: "You're the liftie. The last gondola is coming down. You run." Short, punchy, present tense.
@@ -35,7 +35,7 @@ What keeps viewers (from En's own short, our best so far; frames from it are in 
 
 Each scene has:
 - `lines`: narration, short sentences. `speed` (default 1.0; 0.85 only for the final line), `pause` seconds after it.
-- `prompt`: under 35 words, subject first, describing ONE clear picture. The flat vector style is added automatically. Name the monster strongly ("a huge creepy monster, ...") or the flat style can hide it. Repeat the same character description word for word in each scene. One person a scene. Say "nobody" in empty scenes.
+- `prompt`: under 35 words, subject first, describing ONE clear picture. The 3D animated style is added automatically. Name the monster strongly ("a huge creepy monster, ...") or the style can hide it. Repeat the same character description word for word in each scene. One person a scene. Say "nobody" in empty scenes.
 - `seed`: any number.
 - `motion`: zoom_in, zoom_out, punch (shock), shake (running), breathe, creep (slow dread), flicker.
 - `focus`: optional [x, y] from 0 to 1, where the camera zooms, such as the face.

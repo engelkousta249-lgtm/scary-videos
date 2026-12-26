@@ -1,8 +1,8 @@
 import torch,sys,json,gc,time,os,subprocess
 import pathlib
 M=os.environ.get("SV_MODEL",str(pathlib.Path.home()/"sv-model"));dt=torch.bfloat16
-STYLE="flat vector illustration, 2d motion graphics explainer animation style, minimalist geometric shapes, smooth flat colors, soft gradients, no outlines, deep navy blue night palette, simple cartoon characters with small dot eyes, clean adobe illustrator art, sinister eerie horror mood, menacing silhouettes, dark shadows"
-NEG="cute, friendly, kawaii, smiling monster, big round cartoon eyes, childish, photorealistic, photo, realistic, 3d render, unreal engine, cgi, detailed skin, comic book, ink, hatching, line art, thick outlines, sketch, painterly, anime, chibi, text, letters, watermark, signature, speech bubble, frame, border, nude, gore, blood, deformed hands, extra fingers, extra limbs, duplicate person, blurry"
+STYLE="3d animated horror film still, stylized 3d cgi animation, cinematic 3d render, expressive 3d cartoon characters, soft volumetric moonlight, deep navy blue night palette, dramatic rim light, dark shadows, sinister eerie horror mood, menacing creature, octane render"
+NEG="cute, friendly, kawaii, smiling monster, childish, chibi, photo, photograph, live action, real person, flat vector, 2d, flat illustration, flat colors, vector art, comic book, ink, line art, thick outlines, sketch, painterly, anime, text, letters, watermark, signature, speech bubble, frame, border, nude, gore, blood, deformed hands, extra fingers, extra limbs, duplicate person, blurry"
 W,H=768,1344
 def enc(jobs):
     from diffusers import StableDiffusionXLPipeline as P
