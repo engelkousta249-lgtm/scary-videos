@@ -8,5 +8,5 @@ mkdir -p ~/sv-voice; B=https://github.com/thewh1teagle/kokoro-onnx/releases/down
 python3 -c "
 from huggingface_hub import snapshot_download as s;import pathlib
 s('Lykon/dreamshaper-xl-v2-turbo',allow_patterns=['*.json','*.txt','*fp16.safetensors'],local_dir=str(pathlib.Path.home()/'sv-model'))" 2>&1 | tail -1
-fc-list | grep -qi anton || echo "WARNING: Anton font missing"
+fc-list | grep -qi poppins || echo "WARNING: Poppins font missing"
 echo SETUP OK

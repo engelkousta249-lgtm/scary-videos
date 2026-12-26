@@ -21,19 +21,26 @@ To redraw a scene: delete its `pN.png`, change its `prompt` or `seed`, run `img.
 ## story.json
 See `stories/example-dont-count-the-stairs.json` for the fields (that example is an older, slower video).
 
-What keeps viewers (from a reference short with 500k views):
-- 55-68 seconds, 14-18 scenes, each scene 3-4 seconds. The video cuts between a wide and a close shot every ~1.8 s, and captions show one word at a time.
-- The monster or main threat is on screen in the very first second, and the first line is the hook.
-- Fast narration: leave `speed` at the default 1.0, use short punchy sentences, 1-2 lines per scene.
-- Realistic cinematic 3D look (like a horror film made in Unreal Engine), dark scenes; `img.py` adds this style. Give every scene a `close`: [x, y] point of the most interesting detail (a face, eyes, hands).
-- Images cannot show readable text (a phone screen, a sign): say it in the narration instead.
+What keeps viewers (from En's own short, our best so far; frames from it are in `reference/en-best-short-frames.jpg`: look at them before writing):
+- Look: flat vector 2D motion-graphics style (like an After Effects explainer), deep navy night palette, simple cartoon characters with small dot eyes; `img.py` adds this style. NOT realistic 3D.
+- About 60 seconds, 16-20 scenes of about 3 seconds each. The video cuts between a wide and a close shot every ~1.8 s.
+- Captions are small white bold words, 1-3 at a time, near the bottom, with the longest word in red (`film.py` does this).
+- Narration talks to the viewer in second person: "You're the liftie. The last gondola is coming down. You run." Short, punchy, present tense.
+- A red clock in the top-left corner shows story time and ticks forward (`clock`, e.g. "23:41"; it carries over to later scenes until changed). It builds a countdown feeling.
+- The monster or main threat is on screen in the very first second, and the first line is the hook. Mystery builds, then a shocking twist at the end.
+- Leave `speed` at the default 1.0. Give every scene a `close`: [x, y] point of the most interesting detail.
+- Images cannot show readable text (a phone screen, a sign, a newspaper): say it in the narration instead.
+- Write "falling snow" in a prompt only when the scene is outdoors in snow.
+- Use `red`: true on the 1-3 climax scenes to tint the frame red.
 
 Each scene has:
 - `lines`: narration, short sentences. `speed` (default 1.0; 0.85 only for the final line), `pause` seconds after it.
-- `prompt`: under 35 words, subject first, describing ONE clear picture. The comic style is added automatically. Repeat the same character description word for word in each scene. One person a scene. Say "nobody" in empty scenes.
+- `prompt`: under 35 words, subject first, describing ONE clear picture. The flat vector style is added automatically. Name the monster strongly ("a huge creepy monster, ...") or the flat style can hide it. Repeat the same character description word for word in each scene. One person a scene. Say "nobody" in empty scenes.
 - `seed`: any number.
 - `motion`: zoom_in, zoom_out, punch (shock), shake (running), breathe, creep (slow dread), flicker.
 - `focus`: optional [x, y] from 0 to 1, where the camera zooms, such as the face.
+- `clock`: optional story time shown in red top-left, e.g. "23:41".
+- `red`: true to tint the scene red (climax).
 - `light`: 0.5 for dark. `lights_out`: true for a power cut. `flash`: true on the big shock.
 - `sfx`: names, or [name, seconds from scene start]: boom, creak, thud, stab, power, rise, breath, run, steps, heartbeat, knock.
 
