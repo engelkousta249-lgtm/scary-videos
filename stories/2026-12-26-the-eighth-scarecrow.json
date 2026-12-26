@@ -1,0 +1,396 @@
+{
+ "slug": "the-eighth-scarecrow",
+ "title": "Seven scarecrows guard this field. Tonight you count eight.",
+ "scenes": [
+  {
+   "lines": [
+    "Seven scarecrows guard this cornfield.",
+    "Tonight, you count eight."
+   ],
+   "prompt": "a huge creepy scarecrow monster with a burlap sack head, stitched black grin, glowing white dot eyes and long thin straw fingers standing in a dark cornfield at night, full moon",
+   "seed": 801,
+   "motion": "punch",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "close": [
+    0.5,
+    0.3
+   ],
+   "clock": "23:51",
+   "flash": true,
+   "sfx": [
+    "boom"
+   ]
+  },
+  {
+   "lines": [
+    "You're the new farmhand.",
+    "One rule."
+   ],
+   "prompt": "a young man with messy red hair, a green flannel shirt and brown overalls standing on the porch of a lonely wooden farmhouse at night holding a flashlight",
+   "seed": 802,
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "close": [
+    0.5,
+    0.35
+   ]
+  },
+  {
+   "lines": [
+    "Count them before midnight.",
+    "Never let the count change."
+   ],
+   "prompt": "an old farmer with a gray beard, a straw hat and a tan coat pointing at a dark cornfield at night, stern face, wooden fence",
+   "seed": 803,
+   "motion": "creep",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "close": [
+    0.45,
+    0.3
+   ],
+   "sfx": [
+    [
+     "creak",
+     0.3
+    ]
+   ]
+  },
+  {
+   "lines": [
+    "Tonight he's in town.",
+    "You're alone."
+   ],
+   "prompt": "an old rusty pickup truck driving away down a long dirt road at night, red tail lights, cornfields on both sides, nobody",
+   "seed": 804,
+   "motion": "zoom_out",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "close": [
+    0.5,
+    0.55
+   ],
+   "clock": "23:52"
+  },
+  {
+   "lines": [
+    "Your flashlight sweeps the rows.",
+    "Six. Seven. Eight."
+   ],
+   "prompt": "a young man with messy red hair, a green flannel shirt and brown overalls shining a flashlight beam into tall dark cornstalks at night, worried face",
+   "seed": 805,
+   "motion": "creep",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "close": [
+    0.5,
+    0.35
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "lines": [
+    "The new one stands by the yard.",
+    "Facing the house."
+   ],
+   "prompt": "a huge creepy scarecrow monster with a burlap sack head, stitched black grin, glowing white dot eyes and long thin straw fingers on a wooden pole by a farmyard fence, farmhouse behind",
+   "seed": 806,
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "close": [
+    0.5,
+    0.28
+   ],
+   "clock": "23:54",
+   "light": 0.5,
+   "sfx": [
+    "rise"
+   ]
+  },
+  {
+   "lines": [
+    "You blink.",
+    "The pole is empty."
+   ],
+   "prompt": "empty wooden cross-shaped post standing alone at the edge of a dark cornfield at night, loose straw on the ground, no people, nobody",
+   "seed": 907,
+   "motion": "punch",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "close": [
+    0.5,
+    0.6
+   ],
+   "sfx": [
+    "stab"
+   ]
+  },
+  {
+   "lines": [
+    "You run inside. You call the farmer."
+   ],
+   "prompt": "a young man with messy red hair, a green flannel shirt and brown overalls holding a phone to his ear in a dark farmhouse kitchen, back against the door, scared",
+   "seed": 808,
+   "motion": "shake",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "close": [
+    0.5,
+    0.32
+   ],
+   "clock": "23:56",
+   "sfx": [
+    "run"
+   ]
+  },
+  {
+   "lines": [
+    "You tell him. Eight.",
+    "He says, good."
+   ],
+   "prompt": "a young man with messy red hair, a green flannel shirt and brown overalls with a phone at his ear, face pale with shock, dark kitchen, close-up",
+   "seed": 809,
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "close": [
+    0.5,
+    0.38
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "lines": [
+    "Stay inside. Almost done.",
+    "The line goes dead."
+   ],
+   "prompt": "old black telephone receiver dangling on its curly cord beside a kitchen wall at night, dark empty kitchen, no people, nobody",
+   "seed": 910,
+   "motion": "creep",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "close": [
+    0.5,
+    0.45
+   ],
+   "light": 0.5
+  },
+  {
+   "lines": [
+    "The last farmhand's boots sit by the door.",
+    "He left without them."
+   ],
+   "prompt": "pair of old muddy brown work boots on a wooden floor beside a closed door, dim moonlight, still life, no people, nobody",
+   "seed": 911,
+   "motion": "breathe",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "close": [
+    0.5,
+    0.65
+   ],
+   "clock": "23:58"
+  },
+  {
+   "lines": [
+    "Something knocks.",
+    "Slow. Three times."
+   ],
+   "prompt": "a wooden farmhouse front door seen from inside a dark hallway, thin moonlight under the door, long shadow beneath it, nobody",
+   "seed": 812,
+   "motion": "creep",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "close": [
+    0.5,
+    0.8
+   ],
+   "light": 0.5,
+   "sfx": [
+    [
+     "knock",
+     0.2
+    ]
+   ]
+  },
+  {
+   "lines": [
+    "Straw fingers scrape the window."
+   ],
+   "prompt": "long thin straw fingers of a creepy scarecrow monster pressed against a dark farmhouse window from outside, moonlight, close-up",
+   "seed": 813,
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "close": [
+    0.5,
+    0.45
+   ],
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "lines": [
+    "The lights die."
+   ],
+   "prompt": "dark farmhouse kitchen with a dead ceiling lamp, empty wooden chair, faint moonlight through a window, nobody",
+   "seed": 814,
+   "motion": "flicker",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "close": [
+    0.5,
+    0.4
+   ],
+   "clock": "23:59",
+   "lights_out": true,
+   "sfx": [
+    "power"
+   ]
+  },
+  {
+   "lines": [
+    "Every scarecrow turns its head.",
+    "Toward you."
+   ],
+   "prompt": "a row of huge creepy scarecrow monsters with burlap sack heads, stitched black grins and glowing white dot eyes in a cornfield at night, all turning to stare at the viewer",
+   "seed": 815,
+   "motion": "creep",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "close": [
+    0.5,
+    0.35
+   ],
+   "red": true,
+   "sfx": [
+    "rise"
+   ]
+  },
+  {
+   "lines": [
+    "Midnight.",
+    "The door creaks open."
+   ],
+   "prompt": "a young man with messy red hair, a green flannel shirt and brown overalls pressed into the corner of a dark kitchen, terrified, a tall straw shadow falling over him",
+   "seed": 816,
+   "motion": "punch",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "close": [
+    0.5,
+    0.38
+   ],
+   "clock": "00:00",
+   "red": true,
+   "flash": true,
+   "sfx": [
+    "boom",
+    "breath"
+   ]
+  },
+  {
+   "lines": [
+    "At dawn, the farmer counts."
+   ],
+   "prompt": "an old farmer with a gray beard, a straw hat and a tan coat standing at the edge of a cornfield at early dawn, pale blue sky, calm face",
+   "seed": 817,
+   "motion": "zoom_out",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "close": [
+    0.5,
+    0.3
+   ],
+   "clock": "06:12"
+  },
+  {
+   "lines": [
+    "Seven again.",
+    "The new one has red hair."
+   ],
+   "prompt": "scarecrow made of straw and burlap with messy red hair, a green flannel shirt and brown overalls, tied to a wooden post in a cornfield at dawn",
+   "seed": 918,
+   "motion": "creep",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "close": [
+    0.5,
+    0.25
+   ],
+   "sfx": [
+    "rise"
+   ]
+  },
+  {
+   "lines": [
+    "He posts a new ad. Farmhand wanted.",
+    "Just count the scarecrows."
+   ],
+   "prompt": "extreme close-up of a huge creepy scarecrow monster with a burlap sack head, stitched black grin and glowing white dot eyes leaning toward the viewer out of darkness",
+   "seed": 819,
+   "motion": "punch",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "close": [
+    0.5,
+    0.4
+   ],
+   "flash": true,
+   "speed": 0.85,
+   "pause": 1.2,
+   "sfx": [
+    [
+     "boom",
+     0.2
+    ]
+   ]
+  }
+ ]
+}
