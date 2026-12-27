@@ -1,0 +1,379 @@
+{
+ "slug": "three-knocks",
+ "title": "Something knocked on my hatch. I was 300 meters underwater.",
+ "scenes": [
+  {
+   "lines": [
+    "Something is knocking on your hatch.",
+    "Three hundred meters down."
+   ],
+   "prompt": "a huge creepy deep-sea monster with a long eel-like body, pale glowing white eyes and long needle teeth looming behind a small round steel underwater habitat on the dark seabed",
+   "seed": 1201,
+   "motion": "punch",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "close": [
+    0.5,
+    0.3
+   ],
+   "clock": "01:40",
+   "flash": true,
+   "sfx": [
+    "boom",
+    [
+     "knock",
+     1.2
+    ]
+   ]
+  },
+  {
+   "lines": [
+    "You're the night diver. Alone on the seabed."
+   ],
+   "prompt": "a man with a short black beard, a shaved head and an orange thermal diving suit sitting alone in a cramped steel room, blue porthole light",
+   "seed": 2202,
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "close": [
+    0.5,
+    0.35
+   ]
+  },
+  {
+   "lines": [
+    "Your partner Reyes swam out to fix a cable.",
+    "His line went slack."
+   ],
+   "prompt": "a diver in a bright yellow dive suit and round helmet with a headlamp swimming away into dark deep water above a thick black cable on the seabed",
+   "seed": 1203,
+   "motion": "zoom_out",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "close": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "lines": [
+    "Now. Three knocks.",
+    "Let me in."
+   ],
+   "prompt": "a round steel hatch with a big metal wheel inside a dark underwater habitat, blue light, water drops on the metal, nobody",
+   "seed": 1205,
+   "motion": "creep",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "close": [
+    0.5,
+    0.5
+   ],
+   "clock": "01:41",
+   "sfx": [
+    [
+     "knock",
+     0.2
+    ]
+   ]
+  },
+  {
+   "lines": [
+    "The camera shows his yellow suit.",
+    "Lamp off."
+   ],
+   "prompt": "a diver in a bright yellow dive suit and round helmet with a black faceplate standing at a steel hatch on the dark seabed, headlamp off, murky water",
+   "seed": 1206,
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "close": [
+    0.5,
+    0.3
+   ]
+  },
+  {
+   "lines": [
+    "You grab the wheel.",
+    "The radio crackles."
+   ],
+   "prompt": "a man with a short black beard, a shaved head and an orange thermal diving suit gripping a metal hatch wheel with both hands inside a steel habitat, tense face, blue light",
+   "seed": 1207,
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "close": [
+    0.5,
+    0.35
+   ],
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "lines": [
+    "Topside. Don't open it.",
+    "Reyes came up in the bell."
+   ],
+   "prompt": "a woman with a headset and tied-back blond hair in a dark ship control room full of glowing monitors at night, worried face",
+   "seed": 1208,
+   "motion": "creep",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "close": [
+    0.5,
+    0.3
+   ],
+   "clock": "01:42"
+  },
+  {
+   "lines": [
+    "He's here with us."
+   ],
+   "prompt": "a round metal diving bell being lifted out of the dark ocean by a crane onto a ship deck at night, spotlights, nobody",
+   "seed": 1209,
+   "motion": "zoom_out",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "close": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "lines": [
+    "So who's knocking?"
+   ],
+   "prompt": "a man with a short black beard, a shaved head and an orange thermal diving suit staring at a steel hatch in shock, wide eyes, blue light, close-up",
+   "seed": 1210,
+   "motion": "punch",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "close": [
+    0.5,
+    0.38
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "lines": [
+    "Pale eyes slide past the porthole."
+   ],
+   "prompt": "a pale glowing white eye of a huge creepy deep-sea monster with a long eel-like body, pale glowing white eyes and long needle teeth passing outside a round porthole window of an underwater habitat, dark water",
+   "seed": 1211,
+   "motion": "creep",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "close": [
+    0.5,
+    0.45
+   ],
+   "clock": "01:44",
+   "light": 0.5,
+   "sfx": [
+    "rise"
+   ]
+  },
+  {
+   "lines": [
+    "The knocks again.",
+    "Desperate."
+   ],
+   "prompt": "a diver in a bright yellow dive suit and round helmet pounding a gloved fist on a steel hatch on the dark seabed, bubbles rising",
+   "seed": 1212,
+   "motion": "shake",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "close": [
+    0.45,
+    0.4
+   ],
+   "sfx": [
+    "knock",
+    [
+     "knock",
+     1.0
+    ]
+   ]
+  },
+  {
+   "lines": [
+    "Topside says: keep it shut."
+   ],
+   "prompt": "a man with a short black beard, a shaved head and an orange thermal diving suit with his back pressed against a steel hatch, eyes shut, sweating, blue light",
+   "seed": 1213,
+   "motion": "creep",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "close": [
+    0.5,
+    0.3
+   ],
+   "clock": "01:47",
+   "sfx": [
+    "breath"
+   ]
+  },
+  {
+   "lines": [
+    "The lights die."
+   ],
+   "prompt": "dark cramped interior of a steel underwater habitat with dead lamps, faint blue porthole glow, loose cables swinging, nobody",
+   "seed": 1214,
+   "motion": "flicker",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "close": [
+    0.5,
+    0.4
+   ],
+   "clock": "01:49",
+   "lights_out": true,
+   "sfx": [
+    "power"
+   ]
+  },
+  {
+   "lines": [
+    "Jaws close around the hull."
+   ],
+   "prompt": "a huge creepy deep-sea monster with a long eel-like body, pale glowing white eyes and long needle teeth coiled tightly around a small round steel underwater habitat on the dark seabed",
+   "seed": 1215,
+   "motion": "punch",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "close": [
+    0.5,
+    0.35
+   ],
+   "red": true,
+   "flash": true,
+   "sfx": [
+    "boom",
+    "creak"
+   ]
+  },
+  {
+   "lines": [
+    "The knocks get weaker.",
+    "Three. Two. One."
+   ],
+   "prompt": "a gloved hand of a diver pressed weakly against a dark steel hatch underwater, rising bubbles, close-up, nobody",
+   "seed": 2216,
+   "motion": "creep",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "close": [
+    0.5,
+    0.5
+   ],
+   "clock": "01:55",
+   "red": true,
+   "sfx": [
+    [
+     "knock",
+     1.8
+    ]
+   ]
+  },
+  {
+   "lines": [
+    "Silence. Then Reyes on the radio.",
+    "Thanks, partner."
+   ],
+   "prompt": "a man with a short black beard, a shaved head and an orange thermal diving suit holding a radio handset to his ear in a dark habitat, face frozen in horror, close-up",
+   "seed": 1217,
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "close": [
+    0.5,
+    0.38
+   ],
+   "clock": "02:03",
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "lines": [
+    "On the ship, Reyes smiles.",
+    "His eyes glow white."
+   ],
+   "prompt": "a creepy man with curly gray hair, glowing pale white eyes and a wide sinister grin on a dark ship deck at night",
+   "seed": 2218,
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "close": [
+    0.5,
+    0.28
+   ],
+   "sfx": [
+    "rise"
+   ]
+  },
+  {
+   "lines": [
+    "The real Reyes was knocking.",
+    "You never let him in."
+   ],
+   "prompt": "close-up of a creepy man with curly gray hair, glowing pale white eyes and a wide sinister grin in darkness",
+   "seed": 2219,
+   "motion": "punch",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "close": [
+    0.5,
+    0.4
+   ],
+   "flash": true,
+   "speed": 0.85,
+   "pause": 1.2,
+   "sfx": [
+    [
+     "boom",
+     0.2
+    ]
+   ]
+  }
+ ]
+}
