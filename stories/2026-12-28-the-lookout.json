@@ -1,0 +1,388 @@
+{
+ "slug": "the-lookout",
+ "title": "Never answer the light on the ridge.",
+ "scenes": [
+  {
+   "lines": [
+    "Something on the ridge is signaling you."
+   ],
+   "prompt": "a huge creepy deer-skull monster, glowing lantern hanging from its jaw, glowing eyes",
+   "seed": 4101,
+   "motion": "punch",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "close": [
+    0.5,
+    0.3
+   ],
+   "clock": "02:13",
+   "flash": true,
+   "sfx": [
+    "boom"
+   ]
+  },
+  {
+   "lines": [
+    "You're the fire lookout.",
+    "Alone in a glass tower above the forest."
+   ],
+   "prompt": "a man with curly black hair, round glasses, mustard flannel jacket, alone in a glass fire lookout cabin",
+   "seed": 3102,
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "close": [
+    0.5,
+    0.35
+   ]
+  },
+  {
+   "lines": [
+    "One rule from the ranger.",
+    "If a light blinks on the ridge, never blink back."
+   ],
+   "prompt": "a tall wooden fire lookout tower above dark pine forest, nobody",
+   "seed": 3103,
+   "motion": "zoom_out",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "close": [
+    0.5,
+    0.25
+   ]
+  },
+  {
+   "lines": [
+    "Tonight. Blink. Blink. Blink."
+   ],
+   "prompt": "a tiny lantern light on a distant misty pine ridge, nobody",
+   "seed": 3104,
+   "motion": "creep",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "close": [
+    0.5,
+    0.5
+   ],
+   "clock": "02:14",
+   "sfx": [
+    "rise"
+   ]
+  },
+  {
+   "lines": [
+    "Your hand is already on the lamp switch."
+   ],
+   "prompt": "a man with curly black hair, round glasses, mustard flannel jacket, hand on a big searchlight, indoors",
+   "seed": 4105,
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "close": [
+    0.55,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "You radio the ranger.",
+    "He goes quiet."
+   ],
+   "prompt": "a man with curly black hair, round glasses, mustard flannel jacket, holding a handheld radio, worried",
+   "seed": 3106,
+   "motion": "creep",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "close": [
+    0.5,
+    0.38
+   ],
+   "clock": "02:16"
+  },
+  {
+   "lines": [
+    "The last lookout blinked back.",
+    "They never found him."
+   ],
+   "prompt": "empty dark lookout cabin, knocked-over chair, dead lamp on floor, nobody",
+   "seed": 3107,
+   "motion": "creep",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "close": [
+    0.45,
+    0.6
+   ],
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "lines": [
+    "The light blinks again.",
+    "Closer. The tree line."
+   ],
+   "prompt": "a huge creepy deer-skull monster with a glowing lantern in its jaw, between dark pine trunks",
+   "seed": 3108,
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "close": [
+    0.5,
+    0.35
+   ],
+   "clock": "02:21"
+  },
+  {
+   "lines": [
+    "Now it's at the bottom of the stairs."
+   ],
+   "prompt": "glowing lantern at the bottom of a tall wooden tower staircase, nobody",
+   "seed": 3109,
+   "motion": "punch",
+   "focus": [
+    0.5,
+    0.7
+   ],
+   "close": [
+    0.5,
+    0.75
+   ],
+   "clock": "02:29",
+   "sfx": [
+    "thud"
+   ]
+  },
+  {
+   "lines": [
+    "You kill the lights."
+   ],
+   "prompt": "empty dark wooden room, moonlit windows, no people",
+   "seed": 4110,
+   "motion": "flicker",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "close": [
+    0.5,
+    0.45
+   ],
+   "lights_out": true,
+   "sfx": [
+    "power"
+   ]
+  },
+  {
+   "lines": [
+    "The stairs creak.",
+    "One step at a time."
+   ],
+   "prompt": "looking down a steep wooden tower staircase, faint lantern glow below, nobody",
+   "seed": 3111,
+   "motion": "creep",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "close": [
+    0.5,
+    0.75
+   ],
+   "clock": "02:31",
+   "sfx": [
+    "steps",
+    [
+     "creak",
+     1.5
+    ]
+   ]
+  },
+  {
+   "lines": [
+    "You hide under the desk.",
+    "Hold your breath."
+   ],
+   "prompt": "a man with curly black hair, round glasses, mustard flannel jacket, crouching under a desk, scared",
+   "seed": 4112,
+   "motion": "breathe",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "close": [
+    0.5,
+    0.45
+   ],
+   "light": 0.6,
+   "sfx": [
+    "breath"
+   ]
+  },
+  {
+   "lines": [
+    "A face rises past the window."
+   ],
+   "prompt": "a huge creepy deer-skull monster with a glowing lantern in its jaw, face pressed against a cabin window",
+   "seed": 3113,
+   "motion": "punch",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "close": [
+    0.5,
+    0.35
+   ],
+   "clock": "02:33",
+   "red": true,
+   "flash": true,
+   "sfx": [
+    "boom"
+   ]
+  },
+  {
+   "lines": [
+    "The lantern blinks.",
+    "Asking."
+   ],
+   "prompt": "close-up of a huge creepy deer-skull monster with a glowing lantern in its jaw",
+   "seed": 3114,
+   "motion": "creep",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "close": [
+    0.5,
+    0.6
+   ],
+   "red": true,
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "lines": [
+    "You don't answer.",
+    "You don't move."
+   ],
+   "prompt": "a man with curly black hair, round glasses, mustard flannel jacket, eyes squeezed shut, terrified, close-up",
+   "seed": 3115,
+   "motion": "creep",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "close": [
+    0.5,
+    0.38
+   ],
+   "clock": "02:34",
+   "red": true,
+   "sfx": [
+    "breath"
+   ]
+  },
+  {
+   "lines": [
+    "Hours pass.",
+    "It climbs down. The sky goes gray."
+   ],
+   "prompt": "pale gray dawn over misty pine forest from a lookout window, nobody",
+   "seed": 3116,
+   "motion": "zoom_out",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "close": [
+    0.5,
+    0.5
+   ],
+   "clock": "05:58",
+   "sfx": [
+    "rise"
+   ]
+  },
+  {
+   "lines": [
+    "You made it.",
+    "But the lamp behind you is warm."
+   ],
+   "prompt": "a man with curly black hair, round glasses, mustard flannel jacket, at a cabin window at dawn, relieved",
+   "seed": 3117,
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "close": [
+    0.5,
+    0.32
+   ],
+   "clock": "05:59"
+  },
+  {
+   "lines": [
+    "It was never signaling you.",
+    "It was answering."
+   ],
+   "prompt": "a man with curly black hair, round glasses, mustard flannel jacket, frozen in shock, glow behind him, close-up",
+   "seed": 3118,
+   "motion": "creep",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "close": [
+    0.5,
+    0.38
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "lines": [
+    "Behind you, something blinks back."
+   ],
+   "prompt": "a huge creepy deer-skull monster with a glowing lantern in its jaw, crouching inside a dark wooden cabin",
+   "seed": 3119,
+   "motion": "punch",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "close": [
+    0.5,
+    0.35
+   ],
+   "flash": true,
+   "speed": 0.85,
+   "pause": 1.2,
+   "sfx": [
+    [
+     "boom",
+     0.2
+    ]
+   ]
+  }
+ ]
+}
