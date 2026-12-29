@@ -1,0 +1,385 @@
+{
+ "slug": "the-return-slot",
+ "title": "Every night at 1 AM, something returns a book.",
+ "scenes": [
+  {
+   "lines": [
+    "Every night at one, something returns a book."
+   ],
+   "prompt": "a huge creepy paper-skinned monster, long gray fingers, glowing eyes, peering through a library door slot",
+   "seed": 5200,
+   "motion": "punch",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "close": [
+    0.5,
+    0.37
+   ],
+   "clock": "00:58",
+   "flash": true,
+   "sfx": [
+    "boom"
+   ]
+  },
+  {
+   "lines": [
+    "You're the night librarian.",
+    "Alone in an old stone library."
+   ],
+   "prompt": "a young man, shaved head, black beard, teal sweater, alone at a desk in a dark stone library",
+   "seed": 5201,
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "close": [
+    0.5,
+    0.31999999999999995
+   ]
+  },
+  {
+   "lines": [
+    "One rule from old Mr. Hale.",
+    "Stamp it returned. Never read the card."
+   ],
+   "prompt": "a smiling old man with white hair and a long gray coat in a library doorway at dawn (reused frame)",
+   "seed": 6302,
+   "motion": "zoom_out",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "close": [
+    0.5,
+    0.47
+   ]
+  },
+  {
+   "lines": [
+    "One o'clock.",
+    "The slot creaks open."
+   ],
+   "prompt": "a brass book return slot opening in a heavy wooden door, pitch darkness behind, nobody",
+   "seed": 5203,
+   "motion": "creep",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "close": [
+    0.5,
+    0.47
+   ],
+   "clock": "01:00",
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "lines": [
+    "A book drops.",
+    "Soaking wet. Ice cold."
+   ],
+   "prompt": "a wet old leather book lying on a stone floor under a door slot, puddle, nobody",
+   "seed": 5204,
+   "motion": "punch",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "close": [
+    0.5,
+    0.57
+   ],
+   "sfx": [
+    "thud"
+   ]
+  },
+  {
+   "lines": [
+    "You open the cover.",
+    "You read the card."
+   ],
+   "prompt": "a young man, shaved head, black beard, teal sweater, reading an open old book, worried",
+   "seed": 5205,
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "close": [
+    0.5,
+    0.31999999999999995
+   ],
+   "clock": "01:01"
+  },
+  {
+   "lines": [
+    "Every borrower on it went missing.",
+    "One a year."
+   ],
+   "prompt": "endless rows of dusty old library shelves in darkness, nobody",
+   "seed": 5206,
+   "motion": "creep",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "close": [
+    0.5,
+    0.37
+   ],
+   "sfx": [
+    "rise"
+   ]
+  },
+  {
+   "lines": [
+    "The last line is tonight's date.",
+    "And your name."
+   ],
+   "prompt": "a young man, shaved head, black beard, teal sweater, terrified face, close-up",
+   "seed": 5207,
+   "motion": "punch",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "close": [
+    0.5,
+    0.37
+   ],
+   "clock": "01:02",
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "lines": [
+    "Something scratches the door."
+   ],
+   "prompt": "a huge creepy paper-skinned monster, long gray fingers, glowing eyes, silhouette behind a frosted glass door",
+   "seed": 5208,
+   "motion": "creep",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "close": [
+    0.5,
+    0.31999999999999995
+   ],
+   "sfx": [
+    "knock"
+   ]
+  },
+  {
+   "lines": [
+    "You call Mr. Hale.",
+    "He doesn't sound surprised."
+   ],
+   "prompt": "a young man, bald shaved head, black beard, teal sweater, holding an old telephone, scared",
+   "seed": 6309,
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "close": [
+    0.5,
+    0.31999999999999995
+   ],
+   "clock": "01:04"
+  },
+  {
+   "lines": [
+    "Stamp it, he says.",
+    "Stamp it returned. Now."
+   ],
+   "prompt": "desk with an open book and a rubber stamp, a skeletal creature lurking in the corner (reused frame)",
+   "seed": 6310,
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "close": [
+    0.5,
+    0.47
+   ]
+  },
+  {
+   "lines": [
+    "The lights die."
+   ],
+   "prompt": "a dark empty old library hall, moonlight through tall windows, nobody",
+   "seed": 5211,
+   "motion": "flicker",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "close": [
+    0.5,
+    0.37
+   ],
+   "lights_out": true,
+   "sfx": [
+    "power"
+   ]
+  },
+  {
+   "lines": [
+    "The slot stretches open.",
+    "Wider. And wider."
+   ],
+   "prompt": "a huge creepy paper-skinned monster, long gray fingers, glowing eyes, crawling through a door slot",
+   "seed": 5212,
+   "motion": "punch",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "close": [
+    0.5,
+    0.37
+   ],
+   "clock": "01:07",
+   "red": true,
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "lines": [
+    "It's inside."
+   ],
+   "prompt": "a huge creepy paper-skinned monster, long gray fingers, glowing eyes, crawling between library shelves",
+   "seed": 5213,
+   "motion": "creep",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "close": [
+    0.5,
+    0.37
+   ],
+   "red": true,
+   "sfx": [
+    "steps"
+   ]
+  },
+  {
+   "lines": [
+    "You slam the stamp down.",
+    "Returned."
+   ],
+   "prompt": "a young man, shaved head, black beard, teal sweater, slamming a rubber stamp on a book",
+   "seed": 5214,
+   "motion": "shake",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "close": [
+    0.5,
+    0.42000000000000004
+   ],
+   "clock": "01:09",
+   "red": true,
+   "flash": true,
+   "sfx": [
+    "stab"
+   ]
+  },
+  {
+   "lines": [
+    "Silence.",
+    "The lights come back on."
+   ],
+   "prompt": "a quiet old library hall, warm lamps glowing, empty, nobody",
+   "seed": 5215,
+   "motion": "zoom_out",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "close": [
+    0.5,
+    0.42000000000000004
+   ],
+   "clock": "05:58",
+   "sfx": [
+    "rise"
+   ]
+  },
+  {
+   "lines": [
+    "At dawn, Mr. Hale walks in.",
+    "Smiling."
+   ],
+   "prompt": "a smiling old man with white hair and a long gray coat in a library doorway at dawn",
+   "seed": 5216,
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "close": [
+    0.5,
+    0.31999999999999995
+   ],
+   "clock": "06:00"
+  },
+  {
+   "lines": [
+    "Thank you, he says.",
+    "Sixty years I sat on that shelf."
+   ],
+   "prompt": "a smiling old man with white hair and a long gray coat, holding an old leather book, close-up",
+   "seed": 5217,
+   "motion": "creep",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "close": [
+    0.5,
+    0.31999999999999995
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "lines": [
+    "He slides the book back on the shelf.",
+    "Inside it, you start screaming."
+   ],
+   "prompt": "a young man, shaved head, black beard, teal sweater, terrified face, close-up (reused frame)",
+   "seed": 6318,
+   "motion": "punch",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "close": [
+    0.5,
+    0.37
+   ],
+   "flash": true,
+   "speed": 0.85,
+   "pause": 1.2,
+   "sfx": [
+    [
+     "boom",
+     0.2
+    ]
+   ]
+  }
+ ]
+}
