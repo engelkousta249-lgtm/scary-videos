@@ -1,0 +1,403 @@
+{
+ "slug": "the-midnight-train",
+ "title": "Never get on the midnight train. It has no timetable. #horror #creepy",
+ "scenes": [
+  {
+   "lines": [
+    "The midnight train has no timetable.",
+    "Never get on it."
+   ],
+   "prompt": "huge creepy eyeless monster, black conductor coat, lantern, stepping off black train",
+   "seed": 7100,
+   "motion": "punch",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "close": [
+    0.5,
+    0.32
+   ],
+   "clock": "23:57",
+   "flash": true,
+   "sfx": [
+    "boom"
+   ]
+  },
+  {
+   "lines": [
+    "You're the night signalman.",
+    "Alone, high in the mountains."
+   ],
+   "prompt": "mustached man, round glasses, green railway cap, alone in signal box",
+   "seed": 7101,
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "close": [
+    0.5,
+    0.32
+   ]
+  },
+  {
+   "lines": [
+    "One rule from the old stationmaster.",
+    "If it stops, don't get on."
+   ],
+   "prompt": "empty rainy platform, gas lamp, fog, nobody",
+   "seed": 7102,
+   "motion": "creep",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "close": [
+    0.5,
+    0.37
+   ]
+  },
+  {
+   "lines": [
+    "Midnight. The rails hum."
+   ],
+   "prompt": "wet railway tracks vanishing into fog, nobody",
+   "seed": 7103,
+   "motion": "zoom_out",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "close": [
+    0.5,
+    0.57
+   ],
+   "clock": "00:00",
+   "sfx": [
+    "rise"
+   ]
+  },
+  {
+   "lines": [
+    "A black train rolls in.",
+    "No lights. No driver."
+   ],
+   "prompt": "black old train arriving in foggy station, nobody",
+   "seed": 7104,
+   "motion": "creep",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "close": [
+    0.5,
+    0.42
+   ],
+   "sfx": [
+    "boom"
+   ]
+  },
+  {
+   "lines": [
+    "Pale faces in every window.",
+    "All staring at you."
+   ],
+   "prompt": "pale ghostly passengers staring from dark train window",
+   "seed": 7105,
+   "motion": "punch",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "close": [
+    0.5,
+    0.37
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "lines": [
+    "The conductor steps out."
+   ],
+   "prompt": "huge creepy eyeless monster, black conductor coat, lantern, in open train doorway",
+   "seed": 7106,
+   "motion": "creep",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "close": [
+    0.5,
+    0.32
+   ],
+   "clock": "00:01",
+   "sfx": [
+    "steps"
+   ]
+  },
+  {
+   "lines": [
+    "A ticket. Your name on it."
+   ],
+   "prompt": "close-up of long pale bony fingers in black glove offering a tiny plain white card, no writing",
+   "seed": 7307,
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "close": [
+    0.5,
+    0.47
+   ]
+  },
+  {
+   "lines": [
+    "You run. You lock the door."
+   ],
+   "prompt": "mustached man, round glasses, navy railway uniform and cap, running up stairs, terrified",
+   "seed": 7308,
+   "motion": "shake",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "close": [
+    0.5,
+    0.37
+   ],
+   "sfx": [
+    "run"
+   ]
+  },
+  {
+   "lines": [
+    "Three knocks.",
+    "Your train is waiting."
+   ],
+   "prompt": "huge creepy eyeless monster, black conductor coat, lantern, face pressed to rainy window",
+   "seed": 7109,
+   "motion": "creep",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "close": [
+    0.5,
+    0.32
+   ],
+   "clock": "00:02",
+   "sfx": [
+    "knock"
+   ]
+  },
+  {
+   "lines": [
+    "You call for help. Dead line."
+   ],
+   "prompt": "mustached man, round glasses, navy railway uniform and cap, holding old telephone, scared",
+   "seed": 7310,
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "close": [
+    0.5,
+    0.32
+   ],
+   "clock": "00:03"
+  },
+  {
+   "lines": [
+    "The lights die."
+   ],
+   "prompt": "empty room with tall iron levers, moonlit windows, nobody, no creature",
+   "seed": 7311,
+   "motion": "flicker",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "close": [
+    0.5,
+    0.42
+   ],
+   "lights_out": true,
+   "light": 0.5,
+   "sfx": [
+    "power"
+   ]
+  },
+  {
+   "lines": [
+    "The glass cracks.",
+    "Long fingers reach for you."
+   ],
+   "prompt": "huge creepy eyeless monster, black conductor coat, lantern, fingers through cracked window",
+   "seed": 7112,
+   "motion": "punch",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "close": [
+    0.5,
+    0.37
+   ],
+   "clock": "00:04",
+   "red": true,
+   "sfx": [
+    "stab"
+   ]
+  },
+  {
+   "lines": [
+    "You throw the lever. Red."
+   ],
+   "prompt": "mustached man, round glasses, green railway cap, pulling iron lever, screaming",
+   "seed": 7113,
+   "motion": "shake",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "close": [
+    0.5,
+    0.37
+   ],
+   "red": true,
+   "flash": true,
+   "sfx": [
+    "thud"
+   ]
+  },
+  {
+   "lines": [
+    "The whistle screams.",
+    "The train leaves without you."
+   ],
+   "prompt": "black train vanishing into fog, nobody",
+   "seed": 7114,
+   "motion": "zoom_out",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "close": [
+    0.5,
+    0.42
+   ],
+   "clock": "00:05",
+   "red": true,
+   "sfx": [
+    "rise"
+   ]
+  },
+  {
+   "lines": [
+    "Morning. You made it."
+   ],
+   "prompt": "empty mountain station at dawn, mist, nobody",
+   "seed": 7115,
+   "motion": "zoom_out",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "close": [
+    0.5,
+    0.42
+   ],
+   "clock": "06:10"
+  },
+  {
+   "lines": [
+    "The day crew arrives.",
+    "They walk right past you."
+   ],
+   "prompt": "worker in orange raincoat climbing stairs, worried",
+   "seed": 7116,
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "close": [
+    0.5,
+    0.32
+   ],
+   "clock": "06:12",
+   "sfx": [
+    "steps"
+   ]
+  },
+  {
+   "lines": [
+    "They find you by the lever.",
+    "Your heart stopped at eleven fifty-eight.",
+    "Before the train ever came."
+   ],
+   "prompt": "mustached man, round glasses, green railway cap, slumped asleep in chair, eyes closed",
+   "seed": 7117,
+   "motion": "creep",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "close": [
+    0.5,
+    0.37
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "lines": [
+    "It wasn't here to take you.",
+    "It came to take you home."
+   ],
+   "prompt": "huge creepy eyeless monster, black conductor coat, lantern, looking back from train door",
+   "seed": 7118,
+   "motion": "creep",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "close": [
+    0.5,
+    0.32
+   ]
+  },
+  {
+   "lines": [
+    "Now you wait with the others who said no."
+   ],
+   "prompt": "mustached man, round glasses, green railway cap, ghostly pale, alone on foggy platform",
+   "seed": 7119,
+   "motion": "punch",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "close": [
+    0.5,
+    0.32
+   ],
+   "clock": "23:59",
+   "flash": true,
+   "speed": 0.85,
+   "pause": 1.2,
+   "sfx": [
+    [
+     "boom",
+     0.2
+    ]
+   ]
+  }
+ ]
+}
