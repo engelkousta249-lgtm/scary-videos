@@ -1,0 +1,397 @@
+{
+ "slug": "the-thirteenth-stroke",
+ "title": "If the bell rings thirteen times, don't look down. #horror #creepy",
+ "scenes": [
+  {
+   "lines": [
+    "If the bell rings thirteen times,",
+    "don't look down."
+   ],
+   "prompt": "huge creepy gaunt monster with a cracked bronze bell for a head, long bronze fingers, tattered black robe, in dark snowy belfry, moonlight",
+   "seed": 8200,
+   "motion": "punch",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "close": [
+    0.5,
+    0.25
+   ],
+   "clock": "23:50",
+   "flash": true,
+   "sfx": [
+    "boom"
+   ]
+  },
+  {
+   "lines": [
+    "You're the new bell ringer. New Year's Eve."
+   ],
+   "prompt": "young man, short black beard, grey wool cap, long brown coat, red scarf, climbing narrow stone tower stairs with lantern",
+   "seed": 8201,
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "close": [
+    0.5,
+    0.3
+   ]
+  },
+  {
+   "lines": [
+    "The old ringer vanished last year.",
+    "His note:"
+   ],
+   "prompt": "old wooden desk, one candle, folded letter, empty stone room, nobody",
+   "seed": 8302,
+   "motion": "creep",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "close": [
+    0.5,
+    0.6
+   ],
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "lines": [
+    "Ring twelve. Never look down."
+   ],
+   "prompt": "empty snowy village square seen from high above at night, tiny lanterns, falling snow, nobody",
+   "seed": 8203,
+   "motion": "zoom_out",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "close": [
+    0.5,
+    0.65
+   ]
+  },
+  {
+   "lines": [
+    "Twelve bronze faces circle the bell."
+   ],
+   "prompt": "close-up of giant old bronze bell rim with sculpted human faces, eyes closed, nobody",
+   "seed": 8204,
+   "motion": "creep",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "close": [
+    0.5,
+    0.55
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "lines": [
+    "Midnight.",
+    "You grab the rope."
+   ],
+   "prompt": "3d cartoon young man, short black beard, grey wool cap, long brown coat, red scarf, pulling thick rope in belfry",
+   "seed": 8305,
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "close": [
+    0.5,
+    0.45
+   ],
+   "clock": "23:59"
+  },
+  {
+   "lines": [
+    "One. Two. Three."
+   ],
+   "prompt": "giant bronze bell swinging in snowy stone belfry, moonlight, nobody",
+   "seed": 8206,
+   "motion": "shake",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "close": [
+    0.5,
+    0.4
+   ],
+   "clock": "00:00",
+   "sfx": [
+    "boom",
+    [
+     "boom",
+     1.0
+    ]
+   ]
+  },
+  {
+   "lines": [
+    "Ten. Eleven. Twelve."
+   ],
+   "prompt": "young man, short black beard, grey wool cap, long brown coat, red scarf, letting go of bell rope, exhausted, breathing hard",
+   "seed": 8207,
+   "motion": "breathe",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "close": [
+    0.5,
+    0.3
+   ],
+   "sfx": [
+    "boom"
+   ]
+  },
+  {
+   "lines": [
+    "Silence. Then it swings again."
+   ],
+   "prompt": "giant bronze bell swinging by itself in dark belfry, slack rope, nobody",
+   "seed": 8208,
+   "motion": "punch",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "close": [
+    0.5,
+    0.4
+   ],
+   "sfx": [
+    [
+     "boom",
+     0.6
+    ]
+   ]
+  },
+  {
+   "lines": [
+    "Thirteen.",
+    "You never touched the rope."
+   ],
+   "prompt": "young man, short black beard, grey wool cap, long brown coat, red scarf, staring at slack rope in his hands, terrified",
+   "seed": 8209,
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "close": [
+    0.5,
+    0.3
+   ],
+   "clock": "00:01",
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "lines": [
+    "You look down.",
+    "The whole square looks up at you."
+   ],
+   "prompt": "crowd of pale villagers in dark snowy square staring straight up, glowing white eyes, high angle view, falling snow",
+   "seed": 8210,
+   "motion": "creep",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "close": [
+    0.5,
+    0.5
+   ],
+   "lights_out": true,
+   "sfx": [
+    "power"
+   ]
+  },
+  {
+   "lines": [
+    "Something climbs the tower.",
+    "Ringing with every step."
+   ],
+   "prompt": "huge creepy gaunt monster with a cracked bronze bell for a head, long bronze fingers, tattered black robe, climbing dark spiral stone stairs",
+   "seed": 8211,
+   "motion": "creep",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "close": [
+    0.5,
+    0.25
+   ],
+   "clock": "00:02",
+   "light": 0.7,
+   "sfx": [
+    "steps"
+   ]
+  },
+  {
+   "lines": [
+    "You hide.",
+    "A voice, from inside the bell."
+   ],
+   "prompt": "young man, short black beard, grey wool cap, long brown coat, red scarf, crouching behind giant bronze bell, hand over mouth, scared",
+   "seed": 8212,
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "close": [
+    0.5,
+    0.35
+   ],
+   "sfx": [
+    "breath"
+   ]
+  },
+  {
+   "lines": [
+    "The old ringer. Run."
+   ],
+   "prompt": "dark hollow interior of a giant bronze bell, faint ghostly pale hand pressed against metal, nobody",
+   "seed": 8213,
+   "motion": "creep",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "close": [
+    0.5,
+    0.5
+   ],
+   "light": 0.7,
+   "sfx": [
+    "knock"
+   ]
+  },
+  {
+   "lines": [
+    "Bronze fingers wrap your ankle."
+   ],
+   "prompt": "huge creepy gaunt monster with a cracked bronze bell for a head, long bronze fingers, tattered black robe, long bronze fingers reaching out of darkness",
+   "seed": 8214,
+   "motion": "punch",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "close": [
+    0.5,
+    0.5
+   ],
+   "clock": "00:03",
+   "red": true,
+   "flash": true,
+   "sfx": [
+    "stab"
+   ]
+  },
+  {
+   "lines": [
+    "It drags you up.",
+    "Into the bell."
+   ],
+   "prompt": "young man, short black beard, grey wool cap, long brown coat, red scarf, pulled upward into darkness, screaming",
+   "seed": 8215,
+   "motion": "shake",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "close": [
+    0.5,
+    0.3
+   ],
+   "red": true,
+   "sfx": [
+    "thud",
+    "rise"
+   ]
+  },
+  {
+   "lines": [
+    "The village cheers. Happy New Year."
+   ],
+   "prompt": "snowy village square at night with golden fireworks far above rooftops, falling snow, nobody",
+   "seed": 8216,
+   "motion": "zoom_out",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "close": [
+    0.5,
+    0.35
+   ],
+   "clock": "00:04"
+  },
+  {
+   "lines": [
+    "The bell has thirteen faces now.",
+    "The newest has your beard."
+   ],
+   "prompt": "close-up of bronze bell rim covered in small sculpted metal faces, nobody",
+   "seed": 8317,
+   "motion": "creep",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "close": [
+    0.5,
+    0.5
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "lines": [
+    "The thirteenth stroke was always the last ringer.",
+    "Knocking to get out."
+   ],
+   "prompt": "3d cartoon young man, short black beard, grey wool cap, long brown coat, red scarf, trapped inside dark bell, palms on metal",
+   "seed": 8318,
+   "motion": "punch",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "close": [
+    0.5,
+    0.35
+   ],
+   "clock": "23:59",
+   "speed": 0.85,
+   "pause": 0.6,
+   "sfx": [
+    [
+     "knock",
+     0.3
+    ],
+    [
+     "boom",
+     2.5
+    ]
+   ]
+  }
+ ]
+}
