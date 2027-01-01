@@ -1,0 +1,394 @@
+{
+ "slug": "the-unlisted-container",
+ "title": "Never lift the container that isn't on the list. #horror #creepy",
+ "scenes": [
+  {
+   "lines": [
+    "Never lift the container",
+    "that isn't on the list."
+   ],
+   "prompt": "huge creepy pale monster, long thin bony limbs, no face, wide vertical mouth, glowing white eyes, climbing a giant steel dock crane at night, thick fog",
+   "seed": 9100,
+   "motion": "punch",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "close": [
+    0.5,
+    0.3
+   ],
+   "clock": "02:13",
+   "flash": true,
+   "sfx": [
+    "boom"
+   ]
+  },
+  {
+   "lines": [
+    "You're the crane driver. Forty meters up."
+   ],
+   "prompt": "middle-aged man, thick grey mustache, orange hard hat, yellow high-visibility jacket, sitting in small glass crane cab at night, glowing control levers",
+   "seed": 9101,
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "close": [
+    0.5,
+    0.3
+   ]
+  },
+  {
+   "lines": [
+    "A ship docks. No lights."
+   ],
+   "prompt": "huge dark cargo ship docked in thick fog at night, stacked containers, no lights, nobody",
+   "seed": 9102,
+   "motion": "creep",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "close": [
+    0.5,
+    0.5
+   ],
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "lines": [
+    "The list says three hundred ninety-nine boxes.",
+    "You count four hundred."
+   ],
+   "prompt": "middle-aged man, thick grey mustache, orange hard hat, yellow high-visibility jacket, looking down at glowing tablet, worried face, crane cab at night",
+   "seed": 9103,
+   "motion": "breathe",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "close": [
+    0.5,
+    0.35
+   ]
+  },
+  {
+   "lines": [
+    "One rusted box has no number at all."
+   ],
+   "prompt": "single old rusted shipping container wrapped in heavy chains, on foggy dock at night, nobody",
+   "seed": 9104,
+   "motion": "creep",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "close": [
+    0.5,
+    0.55
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "lines": [
+    "The captain radios.",
+    "Lift it. Don't ask."
+   ],
+   "prompt": "black walkie-talkie with small glowing red light lying on dark crane control desk, nobody",
+   "seed": 9205,
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "close": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "You lock the hooks.",
+    "It's heavy. Too heavy."
+   ],
+   "prompt": "plain rusted shipping container with no markings hanging from crane cables in thick fog, nobody",
+   "seed": 9206,
+   "motion": "shake",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "close": [
+    0.5,
+    0.45
+   ],
+   "clock": "02:17",
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "lines": [
+    "Then scratching. From inside."
+   ],
+   "prompt": "plain rusted shipping container with no markings hanging from crane cables in thick fog, nobody",
+   "seed": 9206,
+   "motion": "creep",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "close": [
+    0.5,
+    0.25
+   ],
+   "light": 0.6,
+   "sfx": [
+    "breath"
+   ]
+  },
+  {
+   "lines": [
+    "You lean to the glass."
+   ],
+   "prompt": "middle-aged man, thick grey mustache, orange hard hat, yellow high-visibility jacket, leaning close to crane cab window, scared wide eyes, fog outside",
+   "seed": 9108,
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "close": [
+    0.5,
+    0.35
+   ]
+  },
+  {
+   "lines": [
+    "Something taps back.",
+    "Forty meters up."
+   ],
+   "prompt": "long pale bony fingers of a huge creepy monster pressed on foggy glass window from outside, night",
+   "seed": 9109,
+   "motion": "punch",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "close": [
+    0.5,
+    0.45
+   ],
+   "sfx": [
+    "knock",
+    [
+     "knock",
+     0.6
+    ]
+   ]
+  },
+  {
+   "lines": [
+    "The radio crackles.",
+    "Drop it in the sea. Now."
+   ],
+   "prompt": "handheld radio glowing red on dark crane control panel, sparks of static, nobody",
+   "seed": 9111,
+   "motion": "flicker",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "close": [
+    0.5,
+    0.5
+   ],
+   "sfx": [
+    "power"
+   ],
+   "clock": "02:20"
+  },
+  {
+   "lines": [
+    "The scratching turns to pounding."
+   ],
+   "prompt": "black walkie-talkie with small glowing red light lying on dark crane control desk, nobody",
+   "seed": 9205,
+   "motion": "shake",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "close": [
+    0.5,
+    0.45
+   ],
+   "clock": "02:21",
+   "red": true,
+   "sfx": [
+    "thud",
+    [
+     "thud",
+     0.8
+    ],
+    [
+     "thud",
+     1.5
+    ]
+   ]
+  },
+  {
+   "lines": [
+    "Your hand is on the release."
+   ],
+   "prompt": "middle-aged man, thick grey mustache, orange hard hat, yellow high-visibility jacket, hand gripping big red lever in crane cab, sweating, terrified face",
+   "seed": 9113,
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "close": [
+    0.45,
+    0.55
+   ],
+   "red": true,
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "lines": [
+    "You pull it."
+   ],
+   "prompt": "rusted shipping container crashing into black sea with huge splash at night, nobody",
+   "seed": 9114,
+   "motion": "punch",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "close": [
+    0.5,
+    0.55
+   ],
+   "red": true,
+   "flash": true,
+   "sfx": [
+    "boom"
+   ]
+  },
+  {
+   "lines": [
+    "Silence."
+   ],
+   "prompt": "middle-aged man, thick grey mustache, orange hard hat, yellow high-visibility jacket, sitting frozen in dark crane cab, pale shocked face, fog outside",
+   "seed": 9115,
+   "motion": "breathe",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "close": [
+    0.5,
+    0.35
+   ],
+   "clock": "02:22",
+   "light": 0.6
+  },
+  {
+   "lines": [
+    "On the deck below, the captain waves both arms.",
+    "No radio in his hands."
+   ],
+   "prompt": "old sea captain with white beard and dark coat waving both arms on foggy ship deck at night, seen from above",
+   "seed": 9116,
+   "motion": "creep",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "close": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "The crew wasn't locked in.",
+    "They were hiding."
+   ],
+   "prompt": "rusted shipping container sinking deep in dark water, bubbles rising, nobody",
+   "seed": 9117,
+   "motion": "creep",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "close": [
+    0.5,
+    0.5
+   ],
+   "sfx": [
+    "rise"
+   ]
+  },
+  {
+   "lines": [
+    "The radio laughs.",
+    "In the captain's voice."
+   ],
+   "prompt": "plain rusted shipping container sinking in dark deep water, air bubbles, underwater view, nobody",
+   "seed": 9217,
+   "motion": "shake",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "close": [
+    0.5,
+    0.3
+   ],
+   "red": true,
+   "sfx": [
+    "stab"
+   ]
+  },
+  {
+   "lines": [
+    "Thank you.",
+    "Now open your door."
+   ],
+   "prompt": "huge creepy pale monster, long thin bony limbs, no face, wide vertical mouth, glowing white eyes, face pressed against crane cab glass window, looking in, night",
+   "seed": 9119,
+   "motion": "punch",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "close": [
+    0.5,
+    0.35
+   ],
+   "clock": "02:23",
+   "speed": 0.85,
+   "pause": 0.6,
+   "sfx": [
+    [
+     "knock",
+     0.3
+    ],
+    [
+     "boom",
+     2.0
+    ]
+   ]
+  }
+ ]
+}
